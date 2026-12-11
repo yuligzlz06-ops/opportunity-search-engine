@@ -176,6 +176,10 @@ POOL.forEach(p=>ALL.has(p.id)||ALL.set(p.id,p));
 /* cover plates by type */
 /* palettes: [hackathon, case, startup, volunteering, fellowship, other] as [bg, lightText?] */
 const PALETTES={
+ ballet:{name:"Rosa ballet",paper:"#f6eeec",v:"#c2185b",shelf:"#d9b8b4",p:[["#7d4a5e",0],["#e8a4b5",1],["#c9a1b8",1],["#f6d6cf",1],["#b5677f",0],["#4a2e38",0]]},
+ fresa:{name:"Fresa",paper:"#fbf0ee",v:"#e0336b",shelf:"#e6b3b8",p:[["#c8264f",0],["#f48fb1",1],["#f7c6d0",1],["#f5e3a6",1],["#8e1f3d",0],["#3d1a24",0]]},
+ lavanda:{name:"Lavanda",paper:"#f4f0f6",v:"#b0479a",shelf:"#cbb7d6",p:[["#6f5a9c",0],["#f2b5c4",1],["#c7b6e6",1],["#f7d2b8",1],["#b8e0d2",1],["#3b2f52",0]]},
+ cacao:{name:"Rosa + chocolate",paper:"#f4ebe7",v:"#d9668a",shelf:"#8a5a49",p:[["#4b2e26",0],["#e9a3b6",1],["#8a5a49",0],["#f3d5d6",1],["#b9737f",0],["#2e1c17",0]]},
  tierra:{name:"Tierra",paper:"#ebe9e5",v:"#b4582f",shelf:"#9c7a58",p:[["#26404a",0],["#b4582f",0],["#61774a",0],["#e2b65c",1],["#7a3434",0],["#1c1c1b",0]]},
  pastel:{name:"Pastel",paper:"#f1efea",v:"#c4654a",shelf:"#c9b8a6",p:[["#a9bccb",1],["#e6b4a3",1],["#b3c2a6",1],["#ecd99a",1],["#c9b2cf",1],["#d9d4cc",1]]},
  cobalto:{name:"Piedra + cobalto",paper:"#e9e7e3",v:"#2f4fd8",shelf:"#8f8a82",p:[["#2a2a29",0],["#2f4fd8",0],["#8c847a",0],["#d8d2c8",1],["#55504b",0],["#3a3a38",0]]},
@@ -183,9 +187,9 @@ const PALETTES={
  joya:{name:"Joya",paper:"#ebe8e3",v:"#c2402b",shelf:"#7d5a48",p:[["#1d2a44",0],["#c2402b",0],["#1f5c4a",0],["#d9a82e",1],["#5a2d4f",0],["#1c1c1b",0]]}
 };
 const TYPES=["Hackathon","Case competition","Startup / social impact","Volunteering","Fellowship"];
-let PAL=PALETTES[store.get("oi-palette","tierra")]||PALETTES.tierra;
+let PAL=PALETTES[store.get("oi-palette","ballet")]||PALETTES.tierra;
 function applyPalette(k){PAL=PALETTES[k]||PALETTES.tierra;store.set("oi-palette",k);const r=document.documentElement.style;r.setProperty("--v",PAL.v);r.setProperty("--paper",PAL.paper);r.setProperty("--shelf",PAL.shelf);document.querySelector(".mark path:last-child")?.setAttribute("fill",PAL.v)}
-applyPalette(store.get("oi-palette","tierra"));
+applyPalette(store.get("oi-palette","ballet"));
 const plate=p=>{const i=TYPES.indexOf(p.type);return PAL.p[i<0?5:i]};
 const ICON={
  heart:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
