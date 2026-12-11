@@ -1,0 +1,63 @@
+[
+ {
+  "id": "imagine-cup-2027",
+  "added": "2026-12-11",
+  "name": "Imagine Cup 2027",
+  "org": "Microsoft",
+  "type": "Startup / social impact",
+  "sectors": ["Technology", "AI", "Health", "Finance"],
+  "format": "Online application, then virtual rounds and a world final",
+  "team": "Student startup team (check the Student Startup category)",
+  "deadline": "2027-02-28",
+  "when": "Applications close",
+  "what": "Microsoft's global startup competition, now in its 25th year. Categories include Healthcare, Financial Services and a Student Startup track. The top prize is $250,000 plus startup credits and mentoring.",
+  "fit": "An AI agent for operations, like your GEPP project, or a pharma supply idea from Pfizer fits the Healthcare or Student Startup tracks.",
+  "link": "https://imaginecup.microsoft.com/"
+ },
+ {
+  "id": "hack-nation-8",
+  "added": "2026-12-11",
+  "name": "Hack-Nation 8th Global AI Hackathon",
+  "org": "Hack-Nation",
+  "type": "Hackathon",
+  "sectors": ["AI", "Technology"],
+  "format": "Online or at hubs such as Harvard, MIT and Stanford",
+  "team": "Join with a team or find one there",
+  "deadline": "2027-02-27",
+  "when": "Hackathon starts (Feb 27 to 28)",
+  "what": "A weekend AI hackathon with builders from 60+ countries. Over $30K in cash prizes, $200K+ in AI tools, and the top teams can enter a Venture Lab. Registration needs approval.",
+  "fit": "A short, intense way to ship another AI agent and meet founders, right as your semester starts.",
+  "link": "https://luma.com/9j6zoc6n",
+  "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/19/6fd8353a-b752-4d95-a83b-5f1125221fe9.png"
+ },
+ {
+  "id": "united-hacks-v8",
+  "added": "2026-12-11",
+  "name": "United Hacks V8",
+  "org": "Hack United",
+  "type": "Hackathon",
+  "sectors": ["Technology", "AI", "Data"],
+  "format": "Fully online",
+  "team": "Solo or up to 4",
+  "deadline": "2027-01-08",
+  "when": "Hackathon starts (Jan 8 to 10)",
+  "what": "A free three-day online hackathon with workshops, mentors and judges from companies like Oracle and Amazon. Over $25K in prizes and a secret theme track.",
+  "fit": "Low-risk warm-up before DeveloperWeek: build a small forecasting or data tool with classmates.",
+  "link": "https://unitedhacks.hackunited.org/"
+ },
+ {
+  "id": "unv-online",
+  "added": "2026-12-11",
+  "name": "UN Online Volunteering",
+  "org": "United Nations Volunteers",
+  "type": "Volunteering",
+  "sectors": ["Data", "Social impact", "Sustainability"],
+  "format": "Online, from a few hours a week",
+  "team": "Solo",
+  "deadline": "",
+  "when": "New tasks posted all the time",
+  "what": "Short remote assignments for UN agencies and NGOs, many in data analysis, research and dashboards. You apply to each task on the UNV platform.",
+  "fit": "Puts a UN name on your CV with data and analysis work, and fits around your Pfizer hours.",
+  "link": "https://app.unv.org/"
+ }
+]

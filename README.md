@@ -17,4 +17,12 @@ Live page: https://yuligzlz06-ops.github.io/opportunity-search-engine/
 ]}
 ```
 
+Optional `"image"`: a URL to a picture for the card cover (for example the event's og:image). Without it the card shows a typographic cover.
+
+## Reserve list for "Look for more options"
+
+`data/pool.json` is an array of extra picks in the same format plus `"added": "YYYY-MM-DD"`. The page's "Look for more options" button reveals them four at a time, newest first, skipping closed deadlines and anything already in today's picks. Each nightly run should add 6 to 10 more and drop ones whose deadline has passed.
+
+Favorites and progress notes are saved in the browser (localStorage).
+
 Commit to `main` and GitHub Pages republishes the page in about a minute.
