@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
- --paper:#ebe9e5;--ink:#1c1c1b;--mute:#74716b;--line:#d3d0ca;--card:#f4f3f0;--v:#7a6a5c;
+ --paper:#ebe9e5;--ink:#1c1c1b;--mute:#74716b;--line:#d3d0ca;--card:#f4f3f0;--v:#b4582f;
  --serif:"Instrument Serif",Georgia,serif;--sans:"Inter Tight",system-ui,sans-serif;
  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
 }
@@ -99,7 +99,7 @@ main{padding:0 clamp(16px,3vw,32px) 48px}
 .shelves{padding:22px;display:grid;gap:36px}
 .shelf h3{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;font:italic 400 40px/1 var(--serif)}
 .shelf h3 small{font:500 12px var(--sans);color:var(--mute)}
-.books{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 18px;border-bottom:10px solid #a39b8f;box-shadow:0 14px 18px -14px rgba(0,0,0,.4);scroll-snap-type:x proximity}
+.books{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 18px;border-bottom:10px solid #9c7a58;box-shadow:0 14px 18px -14px rgba(0,0,0,.4);scroll-snap-type:x proximity}
 .book{flex:0 0 auto;width:62px;height:240px;border-radius:3px 6px 6px 3px;background:var(--plate);color:#fff;border:0;cursor:pointer;position:relative;overflow:hidden;scroll-snap-align:start;transition:transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:inset 6px 0 8px -6px rgba(0,0,0,.5),inset -2px 0 0 rgba(255,255,255,.12)}
 .book:hover,.book[aria-expanded=true]{transform:translateY(-10px)}
 .book::after{content:"";position:absolute;inset:0;background:var(--grain);mix-blend-mode:overlay;opacity:.55}
@@ -127,7 +127,7 @@ main{padding:0 clamp(16px,3vw,32px) 48px}
 </head>
 <body>
 <header class="bar">
- <a class="mark" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 3 12l9 11 9-11z" fill="#1c1c1b"/><path d="M12 1v22L3 12z" fill="#7a6a5c"/></svg>Opportunity Index</a>
+ <a class="mark" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 3 12l9 11 9-11z" fill="#1c1c1b"/><path d="M12 1v22L3 12z" fill="#b4582f"/></svg>Opportunity Index</a>
  <div class="pills">
   <button class="pill ghost" id="libBtn" aria-label="Open my library"><span class="lbl">My library</span><span class="n" id="libN">0</span></button>
   <button class="pill v" id="moreTop"><span class="lbl">Look for more options</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
@@ -174,7 +174,7 @@ days.forEach(d=>d.picks.forEach(p=>ALL.has(p.id)||ALL.set(p.id,{...p,added:d.dat
 POOL.forEach(p=>ALL.has(p.id)||ALL.set(p.id,p));
 
 /* cover plates by type */
-const PLATES={"Hackathon":["#2d2c2a",0],"Case competition":["#8a7f74",0],"Startup / social impact":["#5d6058",0],"Volunteering":["#d4cdc2",1],"Fellowship":["#4b4541",0]};
+const PLATES={"Hackathon":["#26404a",0],"Case competition":["#b4582f",0],"Startup / social impact":["#61774a",0],"Volunteering":["#e2b65c",1],"Fellowship":["#7a3434",0]};
 const plate=p=>PLATES[p.type]||["#1c1c1b",0];
 const ICON={
  heart:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
