@@ -129,6 +129,7 @@ main{padding:0 clamp(16px,3vw,32px) 48px}
 <header class="bar">
  <a class="mark" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 3 12l9 11 9-11z" fill="#1c1c1b"/><path d="M12 1v22L3 12z" fill="#b4582f"/></svg>Opportunity Index</a>
  <div class="pills">
+  <a class="pill ghost" href="book.html" style="text-decoration:none"><span class="lbl">Open the book</span><span aria-hidden="true">❒</span></a>
   <button class="pill ghost" id="libBtn" aria-label="Open my library"><span class="lbl">My library</span><span class="n" id="libN">0</span></button>
   <button class="pill v" id="moreTop"><span class="lbl">Look for more options</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
  </div>
@@ -362,6 +363,7 @@ document.addEventListener("submit",e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")hide()});
 /*PICKER*/
 draw();
+if(location.hash==="#library")openLibrary(null);
 })();
 </script>
 </body>
