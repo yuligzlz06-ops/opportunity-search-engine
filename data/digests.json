@@ -1,0 +1,77 @@
+[
+ {
+  "date": "2026-12-11",
+  "picks": [
+   {
+    "id": "gsc-2027",
+    "name": "Global Scaling Challenge 2027",
+    "org": "University of New Mexico",
+    "type": "Case competition",
+    "sectors": [
+     "Consulting",
+     "Business"
+    ],
+    "format": "Regional qualifiers, then global finals",
+    "team": "Team with a mentor (max 2 teams per school)",
+    "deadline": "2027-01-15",
+    "when": "Team registration closes",
+    "what": "Solve a real case about how a growing company should scale, and pitch your plan to judges. Over $40K in awards.",
+    "fit": "Uses your commercial and ops work at Pfizer and your company projects with KAVAK and Daimler Truck.",
+    "link": "https://business.unm.edu/global-scaling-challenge/team-registration.html"
+   },
+   {
+    "id": "hult-2027",
+    "name": "Hult Prize 2026–27",
+    "org": "Hult Prize Foundation",
+    "type": "Startup / social impact",
+    "sectors": [
+     "Health",
+     "Sustainability",
+     "Social impact"
+    ],
+    "format": "Campus and online rounds",
+    "team": "2 to 4 university students",
+    "deadline": "",
+    "when": "Register interest now",
+    "what": "Build a startup that tackles one of the UN Sustainable Development Goals and pitch it through the rounds to the global finals.",
+    "fit": "A medicine-access or supply-chain idea would build on what you do at Pfizer, and it's a strong CV line.",
+    "link": "https://www.hultprize.org/register"
+   },
+   {
+    "id": "devweek-2027",
+    "name": "DeveloperWeek 2027 Hackathon",
+    "org": "DeveloperWeek",
+    "type": "Hackathon",
+    "sectors": [
+     "Technology",
+     "Data",
+     "AI"
+    ],
+    "format": "Virtual (via Devpost) or in person",
+    "team": "Solo or team",
+    "deadline": "2027-01-25",
+    "when": "Starts (runs to Feb 11)",
+    "what": "Build an app for sponsor challenges from companies like Databricks and Spotify. $12.5K in prizes.",
+    "fit": "Another chance to ship an AI agent like your GEPP project, while you have no classes.",
+    "link": "https://www.developerweek.com/hackathon/"
+   },
+   {
+    "id": "outreach360",
+    "name": "Virtual English teacher",
+    "org": "Outreach360 (via Idealist)",
+    "type": "Volunteering",
+    "sectors": [
+     "Education",
+     "Social impact"
+    ],
+    "format": "Online",
+    "team": "Solo",
+    "deadline": "2027-04-06",
+    "when": "Session starts",
+    "what": "Teach English online to children in Latin America, about 12 hours a week.",
+    "fit": "Uses your English and leadership, and adds a social initiative to your CV. It's the biggest time commitment here.",
+    "link": "https://www.idealist.org/en/volunteer-opportunity/b492c75484a74a37bb00e15d9d9ec6a7-speak-english-go-global-as-a-virtual-volunteer-english-teacher-session-starts-on-april-6-2027-outreach360-peoria"
+   }
+  ]
+ }
+]

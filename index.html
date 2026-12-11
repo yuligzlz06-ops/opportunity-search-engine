@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily project digest</title>
+<meta name="claude:search" content="A daily digest of online projects, hackathons, case competitions, startup challenges and volunteering opportunities for a university student. Each pick is a card with its deadline, format, team size and why it fits, with filters by type and sector, a deadline runway chart, favourites and a button to choose one to start. Bold white, black and vermilion layout, like an annual report cover.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f4efec);--mute:light-dark(#5b5552,#b3aaa5);--line:light-dark(#e6e1de,#2c2421);--card:light-dark(#fff,#1a1310);--v:#ff4a1c;--vs:light-dark(#fff1ec,#2a1610)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,56px)}
+h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font-size:24px}
+a{color:inherit}
+.hero{background:var(--v);color:#fff}
+.hero p{margin:.4em 0 0;max-width:62ch;font-size:17px}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between}
+.days{display:flex;gap:8px;flex-wrap:wrap}
+.days button{background:transparent;color:#fff;border:2px solid #fff;border-radius:999px;padding:8px 16px;min-height:44px;font:600 15px "Instrument Sans",sans-serif;cursor:pointer}
+.days button[aria-pressed=true]{background:#fff;color:var(--v)}
+.run{margin-top:28px;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;align-items:center}
+.row span{font-weight:600;font-size:15px;line-height:1.2}
+.track{position:relative;height:34px;background:rgba(255,255,255,.18);border-radius:4px}
+.fill{position:absolute;inset:0 auto 0 0;background:#fff;border-radius:4px;display:flex;align-items:center;justify-content:flex-end;padding:0 10px;color:var(--v);font:800 18px "Sofia Sans Condensed",sans-serif;white-space:nowrap}
+.fill.out{justify-content:flex-start}
+.fill.out b{position:absolute;left:calc(100% + 8px);color:#fff}
+.axis{display:flex;justify-content:space-between;font-size:13px;opacity:.85;margin-left:calc(min(11em,40%) + 12px)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:20px}
+.bar button,.bar input{min-height:44px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 15px "Instrument Sans",sans-serif;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar input{font-size:16px;font-weight:400;flex:1 1 200px;border-radius:10px;cursor:text}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.card.chosen{border-color:var(--v);box-shadow:0 0 0 2px var(--v)}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--vs);color:light-dark(#a3260a,#ffb59f);font-weight:600}
+.tag.k{background:var(--ink);color:var(--bg)}
+.due{font:800 30px/1 "Sofia Sans Condensed",sans-serif;color:var(--v)}
+.due small{display:block;font:400 14px "Instrument Sans",sans-serif;color:var(--mute);margin-top:4px}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px}
+dt{color:var(--mute)}dd{margin:0}
+.fit{font-size:15px;border-left:3px solid var(--v);padding-left:10px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.acts a,.acts button{min-height:44px;display:inline-flex;align-items:center;border-radius:10px;padding:8px 14px;font:600 15px "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.acts .go{background:var(--v);border-color:var(--v);color:#fff}
+.acts .fav[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.empty{color:var(--mute);padding:24px 0}
+.note{font-size:14px;color:var(--mute);margin-top:24px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;max-width:calc(100% - 32px);font-size:15px;display:none}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}.axis{margin-left:0}}
+</style>
+</head>
+<body>
+<header class="band hero">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1 id="title">Your picks for today</h1>
+    <p id="sub">Projects you can join online, alone or with classmates. Every night a new set is added here.</p>
+   </div>
+   <div class="days" id="days" aria-label="Digest day"></div>
+  </div>
+  <div class="run" id="run" aria-label="Days left until each deadline"></div>
+  <div class="axis" id="axis"></div>
+ </div>
+</header>
+<main class="band">
+ <div class="wrap">
+  <div class="bar" id="types" aria-label="Filter by type"></div>
+  <div class="bar">
+   <input id="q" type="search" placeholder="Search by name, sector or skill" aria-label="Search picks">
+   <button id="favOnly" aria-pressed="false">Saved only</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Press "I want this one" to copy a short message, then paste it in your project chat with Claude to get the full starter kit. Saved picks stay in this browser.</p>
+ </div>
+</main>
+<div id="toast" role="status"></div>
+<script>
+(async()=>{
+const DIGESTS=await fetch("data/digests.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>[]);
+if(!DIGESTS.length){document.getElementById("grid").innerHTML='<p class="empty">No picks yet. Check back tomorrow morning.</p>';return}
+
+
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const parse=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
+const left=s=>s?Math.round((parse(s)-today())/864e5):null;
+const fmt=s=>parse(s).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
+
+const days=[...DIGESTS].sort((a,b)=>b.date.localeCompare(a.date));
+let day=days[0].date,type="All",favOnly=false,favs=store.get("dd-favs",[]),chosen=store.get("dd-chosen","");
+
+function drawDays(){
+ $("#days").innerHTML=days.slice(0,7).map(d=>`<button data-d="${esc(d.date)}" aria-pressed="${d.date===day}">${d.date===days[0].date?"Latest":esc(parse(d.date).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}))}</button>`).join("")+(days.length>1?`<button data-d="all" aria-pressed="${day==="all"}">All days</button>`:"");
+}
+function picks(){
+ const src=day==="all"?days.flatMap(d=>d.picks):days.find(d=>d.date===day).picks;
+ const q=$("#q").value.trim().toLowerCase();
+ return src.filter(p=>(type==="All"||p.type===type)&&(!favOnly||favs.includes(p.id))&&(!q||[p.name,p.org,p.type,p.what,p.fit,...p.sectors].join(" ").toLowerCase().includes(q)));
+}
+function drawRun(list){
+ const dated=list.filter(p=>p.deadline&&left(p.deadline)>=0).sort((a,b)=>a.deadline.localeCompare(b.deadline));
+ const max=Math.max(30,...dated.map(p=>left(p.deadline)));
+ $("#run").innerHTML=dated.map(p=>{const n=left(p.deadline),w=Math.max(6,n/max*100);return `<div class="row"><span>${esc(p.name)}</span><div class="track"><div class="fill${w<22?" out":""}" style="width:${w}%"><b>${n} days</b></div></div></div>`}).join("")||`<p>No upcoming deadlines in this view.</p>`;
+ $("#axis").innerHTML=dated.length?`<span>Today</span><span>${max} days</span>`:"";
+ const d=day==="all"?null:parse(day);
+ $("#title").textContent=day==="all"?"Every pick so far":(day===days[0].date?"Your picks for today":"Picks from "+d.toLocaleDateString("en-US",{month:"long",day:"numeric"}));
+}
+function drawTypes(){
+ const src=day==="all"?days.flatMap(d=>d.picks):days.find(d=>d.date===day).picks;
+ const ts=["All",...new Set(src.map(p=>p.type))];
+ if(!ts.includes(type))type="All";
+ $("#types").innerHTML=ts.map(t=>`<button data-t="${esc(t)}" aria-pressed="${t===type}">${esc(t)}</button>`).join("");
+}
+function drawGrid(list){
+ $("#grid").innerHTML=list.map(p=>{const n=p.deadline?left(p.deadline):null;return `<article class="card${chosen===p.id?" chosen":""}">
+  <div class="meta"><span class="tag k">${esc(p.type)}</span>${p.sectors.map(s=>`<span class="tag">${esc(s)}</span>`).join("")}</div>
+  <h3>${esc(p.name)}</h3>
+  <div class="due">${p.deadline?(n<0?"Closed":n===0?"Today":n+" days"):"Open now"}<small>${esc(p.when)}${p.deadline?" · "+esc(fmt(p.deadline)):""}</small></div>
+  <p style="margin:0">${esc(p.what)}</p>
+  <dl><dt>Who runs it</dt><dd>${esc(p.org)}</dd><dt>Format</dt><dd>${esc(p.format)}</dd><dt>Team</dt><dd>${esc(p.team)}</dd></dl>
+  <div class="fit">${esc(p.fit)}</div>
+  <div class="acts"><button class="go" data-go="${esc(p.id)}">${chosen===p.id?"Chosen":"I want this one"}</button><button class="fav" data-f="${esc(p.id)}" aria-pressed="${favs.includes(p.id)}">${favs.includes(p.id)?"Saved":"Save"}</button><a href="${esc(p.link)}" target="_blank" rel="noopener">Official page</a></div>
+ </article>`}).join("")||`<p class="empty">Nothing matches these filters.</p>`;
+}
+function draw(){drawDays();drawTypes();const l=picks();drawRun(l);drawGrid(l)}
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",4000)}
+
+$("#days").addEventListener("click",e=>{const b=e.target.closest("button");if(b){day=b.dataset.d;draw()}});
+$("#types").addEventListener("click",e=>{const b=e.target.closest("button");if(b){type=b.dataset.t;draw()}});
+$("#q").addEventListener("input",draw);
+$("#favOnly").addEventListener("click",e=>{favOnly=!favOnly;e.currentTarget.setAttribute("aria-pressed",favOnly);draw()});
+$("#grid").addEventListener("click",async e=>{
+ const f=e.target.closest("[data-f]"),g=e.target.closest("[data-go]");
+ if(f){const id=f.dataset.f;favs=favs.includes(id)?favs.filter(x=>x!==id):[...favs,id];store.set("dd-favs",favs);draw()}
+ if(g){const id=g.dataset.go,p=days.flatMap(d=>d.picks).find(x=>x.id===id);chosen=id;store.set("dd-chosen",id);draw();
+  const msg=`I want to start "${p.name}". Please give me the full starter kit.`;
+  try{await navigator.clipboard.writeText(msg);toast("Copied. Paste it in your project chat with Claude.")}catch(err){toast('Tell Claude: '+msg)}}
+});
+draw();
+})();
+</script>
+</body>
+</html>
