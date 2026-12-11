@@ -176,6 +176,7 @@ POOL.forEach(p=>ALL.has(p.id)||ALL.set(p.id,p));
 /* cover plates by type */
 /* palettes: [hackathon, case, startup, volunteering, fellowship, other] as [bg, lightText?] */
 const PALETTES={
+ rosaterra:{name:"Rosa terracota",paper:"#f6eee9",v:"#c0583a",shelf:"#c49a86",p:[["#8a4436",0],["#c46c55",0],["#e5b4a6",1],["#f3d6c8",1],["#b5604c",0],["#4a2a22",0]]},
  ballet:{name:"Rosa ballet",paper:"#f6eeec",v:"#c2185b",shelf:"#d9b8b4",p:[["#7d4a5e",0],["#e8a4b5",1],["#c9a1b8",1],["#f6d6cf",1],["#b5677f",0],["#4a2e38",0]]},
  fresa:{name:"Fresa",paper:"#fbf0ee",v:"#e0336b",shelf:"#e6b3b8",p:[["#c8264f",0],["#f48fb1",1],["#f7c6d0",1],["#f5e3a6",1],["#8e1f3d",0],["#3d1a24",0]]},
  lavanda:{name:"Lavanda",paper:"#f4f0f6",v:"#b0479a",shelf:"#cbb7d6",p:[["#6f5a9c",0],["#f2b5c4",1],["#c7b6e6",1],["#f7d2b8",1],["#b8e0d2",1],["#3b2f52",0]]},
@@ -187,9 +188,9 @@ const PALETTES={
  joya:{name:"Joya",paper:"#ebe8e3",v:"#c2402b",shelf:"#7d5a48",p:[["#1d2a44",0],["#c2402b",0],["#1f5c4a",0],["#d9a82e",1],["#5a2d4f",0],["#1c1c1b",0]]}
 };
 const TYPES=["Hackathon","Case competition","Startup / social impact","Volunteering","Fellowship"];
-let PAL=PALETTES[store.get("oi-palette","ballet")]||PALETTES.tierra;
+let PAL=PALETTES[store.get("oi-palette","rosaterra")]||PALETTES.tierra;
 function applyPalette(k){PAL=PALETTES[k]||PALETTES.tierra;store.set("oi-palette",k);const r=document.documentElement.style;r.setProperty("--v",PAL.v);r.setProperty("--paper",PAL.paper);r.setProperty("--shelf",PAL.shelf);document.querySelector(".mark path:last-child")?.setAttribute("fill",PAL.v)}
-applyPalette(store.get("oi-palette","ballet"));
+applyPalette(store.get("oi-palette","rosaterra"));
 const plate=p=>{const i=TYPES.indexOf(p.type);return PAL.p[i<0?5:i]};
 const ICON={
  heart:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
