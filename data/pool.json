@@ -5,7 +5,12 @@
   "name": "Imagine Cup 2027",
   "org": "Microsoft",
   "type": "Startup / social impact",
-  "sectors": ["Technology", "AI", "Health", "Finance"],
+  "sectors": [
+   "Technology",
+   "AI",
+   "Health",
+   "Finance"
+  ],
   "format": "Online application, then virtual rounds and a world final",
   "team": "Student startup team (check the Student Startup category)",
   "deadline": "2027-02-28",
@@ -20,7 +25,10 @@
   "name": "Hack-Nation 8th Global AI Hackathon",
   "org": "Hack-Nation",
   "type": "Hackathon",
-  "sectors": ["AI", "Technology"],
+  "sectors": [
+   "AI",
+   "Technology"
+  ],
   "format": "Online or at hubs such as Harvard, MIT and Stanford",
   "team": "Join with a team or find one there",
   "deadline": "2027-02-27",
@@ -36,7 +44,11 @@
   "name": "United Hacks V8",
   "org": "Hack United",
   "type": "Hackathon",
-  "sectors": ["Technology", "AI", "Data"],
+  "sectors": [
+   "Technology",
+   "AI",
+   "Data"
+  ],
   "format": "Fully online",
   "team": "Solo or up to 4",
   "deadline": "2027-01-08",
@@ -51,7 +63,11 @@
   "name": "UN Online Volunteering",
   "org": "United Nations Volunteers",
   "type": "Volunteering",
-  "sectors": ["Data", "Social impact", "Sustainability"],
+  "sectors": [
+   "Data",
+   "Social impact",
+   "Sustainability"
+  ],
   "format": "Online, from a few hours a week",
   "team": "Solo",
   "deadline": "",
@@ -59,5 +75,118 @@
   "what": "Short remote assignments for UN agencies and NGOs, many in data analysis, research and dashboards. You apply to each task on the UNV platform.",
   "fit": "Puts a UN name on your CV with data and analysis work, and fits around your Pfizer hours.",
   "link": "https://app.unv.org/"
+ },
+ {
+  "id": "codegeist-2026",
+  "name": "Codegeist 2026",
+  "org": "Atlassian (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Technology",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team, 18+ (Mexico eligible)",
+  "deadline": "2026-12-22",
+  "when": "Submissions close",
+  "what": "Build an app on Atlassian's Forge platform for Jira, Confluence or Rovo. $120,000 in cash across 33 prizes.",
+  "fit": "A short sprint while you're off school: a Jira app for ops or project tracking fits your industrial engineering side.",
+  "link": "https://codegeist2026.devpost.com/",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "code-for-humanity",
+  "name": "Code for Humanity",
+  "org": "Devpost community hackathon",
+  "type": "Hackathon",
+  "sectors": [
+   "Education",
+   "AI",
+   "Social impact"
+  ],
+  "format": "Online",
+  "team": "Solo or team, open worldwide, free",
+  "deadline": "2027-01-15",
+  "when": "Submissions close",
+  "what": "Build an education, AI or web project with social impact. Certificates for every valid entry and non-cash prizes.",
+  "fit": "A low-pressure first hackathon to practise building and pitching before bigger ones.",
+  "link": "https://code-for-humanity.devpost.com/",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "nasbite-case-2027",
+  "name": "NASBITE International Student Case Competition 2027",
+  "org": "NASBITE International",
+  "type": "Case competition",
+  "sectors": [
+   "Consulting",
+   "Business",
+   "International trade"
+  ],
+  "format": "Virtual track (video) or live in Fort Lauderdale in April",
+  "team": "Undergrad and grad students; several teams per school on the virtual track",
+  "deadline": "",
+  "when": "Virtual video due late March 2027; $300 team fee",
+  "what": "Solve a real international business case from a company and present it to judges.",
+  "fit": "Uses your multicultural background and commercial work at Pfizer; a trade and export case is close to your supply chain interests.",
+  "link": "https://nasbite.org/Student_Case_Competition",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "cie-student-challenge-2027",
+  "name": "CIE Global Student Challenge 2027",
+  "org": "International Commission on Illumination (CIE)",
+  "type": "Challenge",
+  "sectors": [
+   "AI",
+   "Sustainability",
+   "Design"
+  ],
+  "format": "Online: 1 to 3 minute video plus documents",
+  "team": "Students worldwide",
+  "deadline": "2027-03-15",
+  "when": "Submission deadline (portal opens Jan 5)",
+  "what": "Explore how AI can be used with light and lighting, for example in daylight, health or ecosystems. Gold, Silver and Bronze prizes, with recognition at CIE 2027 in Nanjing.",
+  "fit": "An unusual international credential that mixes AI with sustainability and human-centred design.",
+  "link": "https://www.cie.co.at/news/cie-global-student-challenge-2027",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "kaggle-store-sales",
+  "name": "Store Sales: Time Series Forecasting",
+  "org": "Kaggle",
+  "type": "Data challenge",
+  "sectors": [
+   "Data",
+   "Retail",
+   "Forecasting"
+  ],
+  "format": "Online, ongoing leaderboard",
+  "team": "Solo or team, free",
+  "deadline": "",
+  "when": "Ongoing (no cash prizes)",
+  "what": "Forecast grocery sales for thousands of products from Corporación Favorita, an Ecuadorian retailer.",
+  "fit": "Directly trains the sell-in forecasting you do at Pfizer, with a public score you can link on your CV.",
+  "link": "https://www.kaggle.com/competitions/store-sales-time-series-forecasting",
+  "image": "https://kaggle.com/competitions/29781/images/header",
+  "added": "2026-12-12"
+ },
+ {
+  "id": "datakind-volunteer",
+  "name": "DataKind volunteer",
+  "org": "DataKind",
+  "type": "Volunteering",
+  "sectors": [
+   "Data",
+   "Social impact"
+  ],
+  "format": "Remote, from anywhere",
+  "team": "Solo, joining DataKind project teams",
+  "deadline": "",
+  "when": "Ongoing: create a volunteer profile",
+  "what": "Use data skills on projects about poverty, healthcare access and climate with social-impact partners, plus virtual DataDive events.",
+  "fit": "Skills-based volunteering that adds real data projects and a global network to your CV.",
+  "link": "https://www.datakind.org/join-us/volunteer/",
+  "added": "2026-12-12"
  }
 ]

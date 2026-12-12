@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-12",
+  "picks": [
+   {
+    "id": "hsil-hackathon-2027",
+    "name": "HSIL Hackathon 2027",
+    "org": "Harvard Health Systems Innovation Lab",
+    "type": "Hackathon",
+    "sectors": [
+     "Health",
+     "AI"
+    ],
+    "format": "Two days at local hubs worldwide, including Latin America (Monterrey has a hub)",
+    "team": "Interdisciplinary teams; students and professionals",
+    "deadline": "2027-04-16",
+    "when": "Hackathon starts (Apr 16 to 17); apply through a hub",
+    "what": "The world's largest health systems hackathon. You design and pitch an AI-powered solution for a high-value health system. Winning teams go into a venture-building program with a Demo Day in Boston.",
+    "fit": "Your Pfizer work with hospital accounts and your AI agent experience are exactly the mix this theme rewards. A Harvard line on your CV in a field you already know.",
+    "link": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+    "image": "https://hsph.harvard.edu/wp-content/uploads/2026/11/hsil-2027-square-live-website-qr-2x-1024x1024.png"
+   },
+   {
+    "id": "apru-global-health-case-2027",
+    "name": "APRU Global Health Virtual Case Competition 2027",
+    "org": "Association of Pacific Rim Universities (APRU)",
+    "type": "Case competition",
+    "sectors": [
+     "Health",
+     "Social impact",
+     "Consulting"
+    ],
+    "format": "Online: 12 weeks to make a video of up to 10 minutes",
+    "team": "3 to 6 students from APRU member universities (free)",
+    "deadline": "2027-05-01",
+    "when": "Team registration closes (opens Jan 1; case sent Mar 15; video due Jun 15)",
+    "what": "Teams get a real global health challenge and present a realistic solution on video. The winner gets $1,000 and every participant gets a certificate.",
+    "fit": "A free, fully online case you can do with Tec classmates (check that Tec is on apru.org/members). Good for practising structured problem solving on a health topic.",
+    "link": "https://www.apru.org/event/the-12th-annual-apru-global-health-virtual-case-competition-2027/"
+   },
+   {
+    "id": "treehacks-2027",
+    "name": "TreeHacks 2027",
+    "org": "Stanford University",
+    "type": "Hackathon",
+    "sectors": [
+     "Technology",
+     "AI",
+     "Sustainability"
+    ],
+    "format": "In person at Stanford, 36 hours; travel and meals covered for accepted hackers",
+    "team": "College students from any country; coders and non-coders",
+    "deadline": "2027-02-12",
+    "when": "Hackathon starts (Feb 12 to 14); applications open now",
+    "what": "Stanford's flagship hackathon, with $1M+ in prizes. Builders from around the world tackle big challenges in 36 hours, with mentors and workshops.",
+    "fit": "It lands right before your semester. A strong place to pitch an ops or AI agent idea and meet founders and recruiters.",
+    "link": "https://treehacks.com/",
+    "image": "https://treehacks.com/assets/og-image.jpg"
+   },
+   {
+    "id": "drivendata-wild-features",
+    "name": "Where the Wild Features Are",
+    "org": "DrivenData",
+    "type": "Data challenge",
+    "sectors": [
+     "Education",
+     "Data",
+     "AI"
+    ],
+    "format": "Online machine-learning competition",
+    "team": "Solo or teams of up to 5 (free, open worldwide)",
+    "deadline": "2027-01-19",
+    "when": "Model submissions close",
+    "what": "Predict kindergarteners' reading scores from audio recordings. $50,000 prize pool; winners are judged on their write-ups.",
+    "fit": "An education-for-good data project you can do from home this month, and the write-up format rewards clear analysis, not only code.",
+    "link": "https://www.drivendata.org/competitions/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "picks": [
    {
