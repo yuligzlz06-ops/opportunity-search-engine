@@ -188,5 +188,118 @@
   "fit": "Skills-based volunteering that adds real data projects and a global network to your CV.",
   "link": "https://www.datakind.org/join-us/volunteer/",
   "added": "2026-12-12"
+ },
+ {
+  "id": "twilio-voice-ai-hackathon",
+  "name": "Twilio Voice AI Hackathon",
+  "org": "Twilio (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "AI",
+   "Technology"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "2027-01-25",
+  "when": "Submissions close",
+  "what": "Build a voice AI agent people actually want to talk to, or a voice-first game character. $30,000 in prizes.",
+  "fit": "A voice agent for customer or supplier calls would build on your negotiation and AI agent experience.",
+  "link": "https://twilio.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/large.png",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "cisco-youth-leadership-2027",
+  "name": "Global Citizen Prize: Cisco Youth Leadership Award",
+  "org": "Global Citizen and Cisco",
+  "type": "Award",
+  "sectors": [
+   "Social impact",
+   "Technology"
+  ],
+  "format": "Online application",
+  "team": "Individual, aged 18 to 35, who leads or works for an initiative",
+  "deadline": "2026-12-18",
+  "when": "Applications close (5 PM ET)",
+  "what": "Three young leaders using technology to help end extreme poverty each win $250,000.",
+  "fit": "Only worth it if you already lead a social project; otherwise save it as a goal for a future initiative.",
+  "link": "https://www.globalcitizen.org/en/prize/youth-leadership/",
+  "image": "https://img.globalcitizen.org/KEZJSMRD3WWh9umvzktix-hvyvocsfzRgQ7tB6kU/1500x670%2Ffilters%3Aquality%2885%29%2Fhttps%3A%2F%2Fmedia.globalcitizen.org%2Fec%2F23%2Fec2361b5-8acd-4e7e-9ea1-029706ecb667%2Fcyla-preview.jpg",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "inchainge-gsc",
+  "name": "Global Student Challenge (The Fresh Connection)",
+  "org": "Inchainge",
+  "type": "Simulation competition",
+  "sectors": [
+   "Supply chain",
+   "Finance",
+   "Sustainability"
+  ],
+  "format": "Online qualification, then a Global Final",
+  "team": "Teams of 4 students",
+  "deadline": "",
+  "when": "Online qualification is usually in mid-May; check the 2027 dates on the page",
+  "what": "Billed as the world's #1 supply chain competition, with teams from 100+ countries running a company in The Fresh Connection simulation.",
+  "fit": "The most direct supply chain credential you can earn as a student, and a perfect match for industrial engineering.",
+  "link": "https://inchainge.com/news-events/flagship/gsc/",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "forage-ge-supply-chain",
+  "name": "GE Aerospace Manufacturing Engineering job simulation",
+  "org": "Forage",
+  "type": "Job simulation",
+  "sectors": [
+   "Supply chain",
+   "Manufacturing"
+  ],
+  "format": "Online, self-paced (3 to 4 hours)",
+  "team": "Solo, free",
+  "deadline": "",
+  "when": "Open any time",
+  "what": "Do the tasks a GE Aerospace supply chain engineer would: interpret data and solve manufacturing problems. You get a certificate at the end.",
+  "fit": "A quick weekend win to add to LinkedIn, and it shows interest in aerospace manufacturing.",
+  "link": "https://www.theforage.com/simulations/ge-aerospace/supply-chain-n0yr",
+  "image": "https://cdn.theforage.com/vinternships/companyassets/ay2tsYxaTif7Nt6z7/AA4Bnq2tJHALwE8cg/1676681027257/supply%20chain%20preview%20tile.png",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "apru-health-poster-2027",
+  "name": "APRU Global Health Student Poster Contest 2027",
+  "org": "Association of Pacific Rim Universities (APRU)",
+  "type": "Research contest",
+  "sectors": [
+   "Health",
+   "Research"
+  ],
+  "format": "Online submission",
+  "team": "Students at APRU member universities",
+  "deadline": "2027-10-01",
+  "when": "Contest window closes (opens Jan 1)",
+  "what": "Present a research poster on a global health topic for the APRU Global Health Conference.",
+  "fit": "A low-cost way to turn a class or Pfizer-related analysis into a research credential.",
+  "link": "https://www.apru.org/event/the-13th-annual-apru-global-health-student-poster-contest-2027/",
+  "added": "2026-12-13"
+ },
+ {
+  "id": "zindi-challenges",
+  "name": "Zindi data science challenges",
+  "org": "Zindi",
+  "type": "Data challenge",
+  "sectors": [
+   "Data",
+   "AI",
+   "Social impact"
+  ],
+  "format": "Online, rolling",
+  "team": "Solo or teams of up to 4, open to the public",
+  "deadline": "",
+  "when": "Rolling: each challenge sets its own deadline",
+  "what": "AI and data challenges for organisations such as Google, Microsoft, AWS and the ITU, many on social-impact problems, with cash prizes.",
+  "fit": "Smaller fields than Kaggle, so a good placing is more reachable while you build your data portfolio.",
+  "link": "https://zindi.africa/competitions",
+  "added": "2026-12-13"
  }
 ]
