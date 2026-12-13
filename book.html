@@ -62,13 +62,16 @@ a{color:inherit}
 .block.r{left:var(--W)}
 .block.l{left:0;border-radius:6px 2px 2px 6px;opacity:0;transition:opacity .4s .5s}
 .book.mid .block.l,.book.end .block.l{opacity:1}
-.leaf{position:absolute;left:var(--W);top:0;width:var(--W);height:var(--H);transform-origin:0 50%;transform-style:preserve-3d;transition:transform 1.05s cubic-bezier(.45,.05,.2,1)}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:var(--paper);color:var(--ink);container-type:size;cursor:pointer}
+.leaf{position:absolute;left:var(--W);top:0;width:calc(var(--W)/8);height:var(--H);transform-style:preserve-3d}
+.sg{position:absolute;top:0;left:0;width:100%;height:100%;transform-origin:0 50%;transform-style:preserve-3d}
+.sg .sg{left:100%}
+.face{position:absolute;top:0;left:0;width:calc(100% + .7px);height:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:var(--paper);color:var(--ink);cursor:pointer}
 .face.back{transform:rotateY(180deg)}
-.face::after{content:"";position:absolute;inset:0;pointer-events:none}
-.face.front::after{background:linear-gradient(90deg,rgba(80,40,40,.22),rgba(80,40,40,0) 7%)}
-.face.back::after{background:linear-gradient(270deg,rgba(80,40,40,.22),rgba(80,40,40,0) 7%)}
-.leaf.cover .front{background:var(--v);color:#fff;border-radius:2px 6px 6px 2px}
+.pw{position:absolute;top:0;width:var(--W);height:var(--H);container-type:size}
+.shd{position:absolute;inset:0;pointer-events:none;background:#3a1418;opacity:var(--sh,0)}
+.sg0>.face.front::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(80,40,40,.25),rgba(80,40,40,0))}
+.sg0>.face.back::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(270deg,rgba(80,40,40,.25),rgba(80,40,40,0))}
+.leaf.cover .front{background:var(--v);color:#fff}
 .leaf.cover .front::before{content:"";position:absolute;inset:0;background:var(--grain);mix-blend-mode:overlay;opacity:.6}
 .cv{position:absolute;inset:7cqw;display:flex;flex-direction:column;justify-content:space-between}
 .cv h2{font:italic 400 11cqw/.9 var(--serif);margin:0}
@@ -145,6 +148,23 @@ a{color:inherit}
 .links a,.links button{min-height:48px;display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;font:500 15px var(--sans);text-decoration:none;cursor:pointer;border:0;background:var(--ink);color:#fff}
 .links .v{background:var(--v)}
 .links .o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+
+/* 3D walkthrough (video 3): the camera travels forward through planes as you scroll */
+.dive .track{position:relative}
+.dive .cam{position:sticky;top:0;height:100vh;margin-bottom:-100vh;perspective:900px;perspective-origin:50% 50%;overflow:hidden}
+.dive .scene{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.dive .snap{height:100vh;scroll-snap-align:start}
+.dive .dv{position:absolute;inset:0;min-height:0;background:none!important;will-change:opacity}
+.dive .dv::before{display:none}
+.dbg{position:sticky;top:0;height:100vh;margin-bottom:-100vh;background:var(--paper);transition:background .8s;overflow:hidden}
+.dbg::after{content:"";position:absolute;inset:0;background:var(--grain);mix-blend-mode:overlay;opacity:.45}
+.dbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform,opacity}
+.dbg[data-th=deep]{background:#2a1a1d}
+.dbg[data-th=tone]{background:var(--plate)}
+.deco{position:absolute;left:50%;top:50%;width:220px;padding:12px 14px;border-radius:4px;background:var(--plate);color:#fff;box-shadow:0 30px 50px -20px rgba(0,0,0,.5);font:italic 400 26px/1 var(--serif);pointer-events:none}
+.deco.light{color:var(--ink)}
+.deco small{display:block;font:500 11px var(--sans);font-style:normal;opacity:.8;margin-bottom:10px}
+.deco.chip{width:auto;padding:10px 20px;border-radius:999px;font:500 16px var(--sans);background:#fff;color:var(--ink)}
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 .dv .hint{position:absolute;right:clamp(20px,5vw,72px);bottom:28px;font-size:12px;opacity:.7;text-align:right}
@@ -208,7 +228,7 @@ let favs=store.get("dd-favs",[]),prog=store.get("oi-progress",{});
 
 /* ---- build pages ---- */
 function plateHTML(p,n){const [bg,l]=plate(p),[a,b]=dueText(p);
- return `<div class="plate${l?" light":""}" style="--plate:${bg}">${p.image?`<img src="${esc(p.image)}" alt="" onerror="this.remove()">`:""}<div class="in"><div class="k"><span>${esc(p.org)}</span><span>[${pad(n)}] ${esc(p.type)}</span></div><div style="display:flex;justify-content:space-between;align-items:end;gap:4cqw"><h3>${esc(p.name)}</h3><div class="big">${a}<small>${b}</small></div></div></div></div>`}
+ return `<div class="plate${l?" light":""}" style="--plate:${bg}">${p.image?`<img src="${esc(p.image)}" alt="" onerror="this.remove()">`:""}<div class="in"><div class="k"><span>${esc(p.org)}</span><span>[${pad(n)}] ${esc(p.type)}</span></div><div style="display:flex;justify-content:space-between;align-items:end;gap:4cqw"><h3${p.name.length>30?' style="font-size:8.5cqw"':""}>${esc(p.name)}</h3><div class="big">${a}<small>${b}</small></div></div></div></div>`}
 function rightHTML(p,n){const f=favs.includes(p.id),s=!!prog[p.id];
  return `<div class="pg"><div class="k"><span>[${pad(n)}] ${esc(p.type)}</span><span>${esc(p.org)}</span></div>
   <p class="lede">${esc(p.what)}</p>
@@ -226,17 +246,47 @@ PICKS.forEach((p,i)=>leaves.push({front:rightHTML(p,i+1),back:PICKS[i+1]?plateHT
 leaves.push({cls:"cover",front:`<div class="pg" style="justify-content:center;align-items:center;text-align:center"><h3>See you<br>tomorrow</h3><p>New picks at 3 AM.</p></div>`,back:`<div class="cv" style="color:#fff"></div>`});
 const N=leaves.length;
 const book=$("#book");
-book.innerHTML=`<div class="shadow"></div><div class="block l"></div><div class="block r"></div>`+leaves.map((l,i)=>`<div class="leaf ${l.cls||""}" data-i="${i}"><div class="face front">${l.front}</div><div class="face back"${i===N-1?' style="background:var(--v)"':""}>${l.back}</div></div>`).join("");
+/* each leaf is 8 linked strips so the paper can bend while it turns (video 2) */
+const SEG=8;
+function leafHTML(l,i){
+ let h="";
+ for(let k=SEG-1;k>=0;k--){
+  const fr=`<div class="face front"><div class="pw" style="left:calc(var(--W)*${-k}/${SEG})">${l.front}</div><div class="shd"></div></div>`;
+  const bk=`<div class="face back"${i===N-1?' style="background:var(--v)"':""}><div class="pw" style="left:calc(var(--W)*${-(SEG-1-k)}/${SEG})">${l.back}</div><div class="shd"></div></div>`;
+  h=`<div class="sg sg${k}">${fr}${bk}${h}</div>`;
+ }
+ return `<div class="leaf ${l.cls||""}" data-i="${i}">${h}</div>`;
+}
+book.innerHTML=`<div class="shadow"></div><div class="block l"></div><div class="block r"></div>`+leaves.map(leafHTML).join("");
 const leafEls=[...book.querySelectorAll(".leaf")];
-
+const segs=leafEls.map(l=>[...l.querySelectorAll(".sg")]);
+const ang=leafEls.map(()=>0),anim=leafEls.map(()=>null);
+function bend(i){
+ const a=ang[i],c=Math.sin(Math.PI*a/180)*52*(anim[i]?.dir||1),S=segs[i];
+ let abs=0;
+ S.forEach((sg,k)=>{const d=k===0?a+c*.55:-(c*1.1)/(SEG-1)*(1+.6*(k/(SEG-1)));abs+=d;sg.style.transform=`rotateY(${-d}deg)`;sg.style.setProperty("--sh",(Math.abs(Math.sin(abs*Math.PI/180))*.12*(anim[i]?1:0)).toFixed(3))});
+}
+function zFor(i){const f=i<spread;return anim[i]?N*.6+4:f?i*.6:(N-i)*.6}
+function place(i){leafEls[i].style.transform=`translateZ(${zFor(i)}px)`;leafEls[i].style.zIndex=anim[i]?N+5:(i<spread?i:N-i)}
+function flip(i,to,delay=0){
+ const from=ang[i];if(from===to&&!anim[i])return;
+ const st=performance.now()+delay,dur=950,dir=to>from?1:-1;
+ anim[i]={dir};
+ const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+ const tick=now=>{if(anim[i]?.dir!==dir)return;const k=Math.max(0,Math.min(1,(now-st)/dur));ang[i]=from+(to-from)*ease(k);place(i);bend(i);
+  if(k<1)requestAnimationFrame(tick);else{anim[i]=null;ang[i]=to;place(i);bend(i)}};
+ requestAnimationFrame(tick);
+}
 let spread=0;  // number of flipped leaves
-function layout(){
- leafEls.forEach((el,i)=>{const f=i<spread;el.style.transform=f?`translateZ(${i*.6}px) rotateY(-180deg)`:`translateZ(${(N-i)*.6}px)`;el.style.zIndex=f?i:N-i});
+function layout(prev=spread){
+ const up=spread>prev;
+ leafEls.forEach((el,i)=>{const t=i<spread?180:0;if(ang[i]!==t){const order=up?i-prev:prev-1-i;flip(i,t,Math.max(0,order)*120)}else place(i)});
  book.classList.toggle("mid",spread>0&&spread<N);book.classList.toggle("end",spread===N);
  document.body.classList.toggle("opened",spread>0);
  $("#pos").textContent=spread===0?"Cover":spread===1?"Contents":spread===N?"Back cover":spread>=N-1?"The end":`${pad(spread-1)} · ${PICKS[spread-2]?.name||""}`;
 }
-function go(s){spread=Math.max(0,Math.min(N,s));layout()}
+leafEls.forEach((_,i)=>{place(i);bend(i)});
+function go(s){const p=spread;spread=Math.max(0,Math.min(N,s));layout(p)}
 layout();
 
 /* ---- opening: pages fly out in a spiral and settle back ---- */
@@ -290,26 +340,57 @@ function diveHTML(p,n){
    <button data-kit="${esc(p.id)}">Get my full starter kit</button><button class="o" data-fav="${esc(p.id)}">${favs.includes(p.id)?"♥ Saved":"♡ Save"}</button><button class="o" data-start="${esc(p.id)}">${prog[p.id]?"In progress":"▷ I'm doing this"}</button></div>
   <p class="rv" style="color:var(--mute);margin:0">“Get my full starter kit” copies a message to paste in your chat with Claude.</p></section>`;
 }
-let zoomer=null,diveEl=null,obs=null,rectFrom=null;
+let zoomer=null,diveEl=null,rectFrom=null,diveRaf=0;
+const DEPTH=1100;
 function dive(i,face){
  const p=PICKS[i];if(!p)return;const [bg,l]=plate(p);
- rectFrom=(leafEls[spread-1]?.querySelector(".face.back")||face).getBoundingClientRect();
+ const rs=[...(leafEls[spread-1]?.querySelectorAll(".face.back")||[])].map(f=>f.getBoundingClientRect());
+ rectFrom=rs.length?(()=>{const a=Math.min(...rs.map(r=>r.left)),t=Math.min(...rs.map(r=>r.top)),r2=Math.max(...rs.map(r=>r.right)),b=Math.max(...rs.map(r=>r.bottom));return{left:a,top:t,width:r2-a,height:b-t}})():face.getBoundingClientRect();
  zoomer=document.createElement("div");zoomer.className="zoomer";zoomer.style.cssText=`--plate:${bg};left:${rectFrom.left}px;top:${rectFrom.top}px;width:${rectFrom.width}px;height:${rectFrom.height}px`;
  if(p.image)zoomer.innerHTML=`<img src="${esc(p.image)}" alt="" onerror="this.remove()">`;
  document.body.appendChild(zoomer);document.body.classList.add("diving");
  requestAnimationFrame(()=>requestAnimationFrame(()=>Object.assign(zoomer.style,{left:"0px",top:"0px",width:"100vw",height:"100vh"})));
- diveEl=document.createElement("div");diveEl.className="dive";diveEl.innerHTML=diveHTML(p,i+1);
- setTimeout(()=>{document.body.appendChild(diveEl);requestAnimationFrame(()=>diveEl.classList.add("on"));diveEl.focus?.();
+ /* planes */
+ const tmp=document.createElement("div");tmp.innerHTML=diveHTML(p,i+1);
+ const planes=[...tmp.querySelectorAll(".dv")],S=planes.length;
+ const th=planes.map(x=>x.classList.contains("deep")?"deep":x.classList.contains("tone")?"tone":"paper");
+ planes.forEach((x,k)=>{const im=x.querySelector(":scope>img");im?.remove()});
+ /* things floating between the planes, so you pass them as you move in */
+ const words=[...(p.sectors||[]),p.type,p.org].filter(Boolean);
+ let deco="";
+ for(let k=0;k<S-1;k++)for(let j=0;j<3;j++){
+  const side=j===0?1:j===1?-1:1,x=side*(34+((k*7+j*13)%10))*innerWidth/100,y=(j===2?18:-26+((k*11)%10))*innerHeight/100,z=-(k+.3+j*.25)*DEPTH;
+  const w=words[(k*3+j)%words.length];
+  deco+=j===1?`<div class="deco chip" data-x="${x}" data-y="${y}" data-z="${z}" data-r="rotateY(${-side*18}deg)">${esc(w)}</div>`
+   :`<div class="deco${l?" light":""}" style="--plate:${bg}" data-x="${x}" data-y="${y}" data-z="${z}" data-r="rotateY(${-side*22}deg) rotateZ(${side*4}deg)"><small>${esc(p.org)}</small>${esc(p.name)}</div>`;
+ }
+ diveEl=document.createElement("div");diveEl.className="dive";
+ diveEl.innerHTML=`<div class="dbg" data-th="tone" style="--plate:${bg}">${p.image?`<img src="${esc(p.image)}" alt="" onerror="this.remove()">`:""}</div><div class="track"><div class="cam"><div class="scene">${deco}</div></div>${planes.map(()=>'<div class="snap"></div>').join("")}</div>`;
+ const scene=diveEl.querySelector(".scene"),dbg=diveEl.querySelector(".dbg"),bgImg=dbg.querySelector("img");
+ planes.forEach(x=>scene.appendChild(x));
+ const decos=[...scene.querySelectorAll(".deco")];
+ let active=-1;
+ const update=()=>{
+  diveRaf=0;const pr=Math.min(S-1,Math.max(0,diveEl.scrollTop/innerHeight));
+  scene.style.transform=`rotateY(${Math.sin(pr*1.4)*3}deg) rotateX(${Math.cos(pr*1.1)*1.5-1.5}deg)`;
+  const cz=pr*DEPTH;
+  planes.forEach((x,k)=>{const d=k-pr,o=d<0?Math.max(0,1+d*3.2):Math.max(0,1-d*.9);x.style.opacity=o.toFixed(3);x.style.display=o>0.01?"flex":"none";x.style.transform=`translateZ(${Math.min(600,-k*DEPTH+cz)}px)`;x.style.pointerEvents=Math.abs(d)<.35?"auto":"none"});
+  decos.forEach(e=>{const z=+e.dataset.z+cz;const vis=z<650&&z>-3*DEPTH;e.style.display=vis?"block":"none";if(!vis)return;e.style.opacity=Math.max(0,Math.min(1,(650-z)/300,(z+3*DEPTH)/DEPTH)).toFixed(3);e.style.transform=`translate(-50%,-50%) translate3d(${e.dataset.x}px,${e.dataset.y}px,${z}px) ${e.dataset.r}`});
+  if(bgImg){bgImg.style.opacity=(Math.max(0,1-pr*1.3)*.6).toFixed(3);bgImg.style.transform=`scale(${1+pr*.35})`}
+  const k=Math.round(pr);
+  if(k!==active){active=k;dbg.dataset.th=th[k];
+   planes[k].querySelectorAll(".rv").forEach((r,j)=>setTimeout(()=>r.classList.add("in"),j*80));
+   planes[k].querySelectorAll(".fill").forEach(f=>setTimeout(()=>f.style.width=f.dataset.w+"%",300));
+   const tl=$("#tl");if(tl)tl.textContent=`[${pad(i+1)}/${pad(PICKS.length)}] ${planes[k].dataset.t}`;}
+ };
+ diveEl.addEventListener("scroll",()=>{if(!diveRaf)diveRaf=requestAnimationFrame(update)},{passive:true});
+ setTimeout(()=>{document.body.appendChild(diveEl);update();requestAnimationFrame(()=>diveEl.classList.add("on"));
   thumb.innerHTML=`<div class="tp${l?" light":""}" style="--plate:${bg}"><b>${esc(p.name)}</b></div><small id="tl">[${pad(i+1)}/${pad(PICKS.length)}] Cover</small>`;thumb.classList.add("on");$("#back").classList.add("on");
-  obs=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
-   e.target.querySelectorAll(".rv").forEach((r,k)=>setTimeout(()=>r.classList.add("in"),k*120));
-   e.target.querySelectorAll(".fill").forEach(f=>setTimeout(()=>f.style.width=f.dataset.w+"%",300));
-   $("#tl").textContent=`[${pad(i+1)}/${pad(PICKS.length)}] ${e.target.dataset.t}`}),{root:diveEl,threshold:.35});
-  diveEl.querySelectorAll(".dv").forEach(s=>obs.observe(s));
+  update();
  },850);
 }
 function undive(){
- if(!diveEl)return;obs?.disconnect();diveEl.classList.remove("on");thumb.classList.remove("on");$("#back").classList.remove("on");
+ if(!diveEl)return;diveEl.classList.remove("on");thumb.classList.remove("on");$("#back").classList.remove("on");
  setTimeout(()=>{diveEl.remove();diveEl=null;document.body.classList.remove("diving");
   Object.assign(zoomer.style,{left:rectFrom.left+"px",top:rectFrom.top+"px",width:rectFrom.width+"px",height:rectFrom.height+"px",opacity:"0"});
   setTimeout(()=>{zoomer.remove();zoomer=null},900)},450);
