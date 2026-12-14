@@ -6,7 +6,7 @@
 <title>Opportunity Index · Daily picks</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Host+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
  --paper:#ebe9e5;--ink:#1c1c1b;--mute:#74716b;--line:#d3d0ca;--card:#f4f3f0;--v:#b4582f;
@@ -140,6 +140,33 @@ main{padding:0 clamp(16px,3vw,32px) 48px}
 .rb .skip{position:absolute;right:20px;bottom:18px;font-size:12px;color:var(--mute);transition:opacity .4s}
 .rb.land .skip{opacity:0}
 .tile.pending .cover{visibility:hidden}
+
+/* Lens ruler: fling between digest days (Yuli's "Lens Ruler (Dots)" spec, in the site's palette) */
+.days[hidden]{display:none!important}
+.lrwrap{padding:0 clamp(16px,3vw,32px) 8px}
+.lr{position:relative;overflow:hidden;margin:0 auto}
+.lrs{position:absolute;left:50%;top:0;width:1080px;height:600px;font-family:"Host Grotesk",system-ui,sans-serif;font-weight:500;color:#111;transform-origin:50% 0}
+.lrs .abs{position:absolute;left:0;top:0;will-change:transform,opacity,filter}
+.lrcard{position:absolute;left:280px;top:0;width:520px;height:380px;border-radius:20px;background:#fff;box-shadow:0 1px 2px rgba(20,20,30,.04),0 12px 32px -18px rgba(20,20,30,.14);overflow:hidden}
+.lrcard::before{content:"";position:absolute;left:50px;top:116px;width:420px;height:140px;background-image:radial-gradient(circle,#ecdcdc 2.5px,transparent 3.1px);background-size:20px 20px}
+.lrcap{margin:0;text-align:center;font-size:12px;color:var(--mute)}
+.lrc{position:absolute;top:20px;height:32px;white-space:nowrap}
+.lrc.l{left:24px;padding-left:42px;font:500 16px/32px "Host Grotesk",sans-serif;letter-spacing:-.2px}
+.lrc.l::before{content:"";position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/svg%3E") center/16px 16px no-repeat #f6eeee}
+.lrc.r{right:20px;padding:0 12px;border-radius:16px;background:#f6eeee;font:400 13px/32px "Host Grotesk",sans-serif;color:#3a3a3e}
+.lrodo{position:absolute;left:136px;top:84px;width:248px;height:204px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent,#000 13%,#000 87%,transparent);mask-image:linear-gradient(180deg,transparent,#000 13%,#000 87%,transparent)}
+.lrcol{width:124px}
+.lrcol>div{position:relative;height:204px}
+.lrcol svg{position:absolute;top:32px;left:10px;width:100px;height:140px}
+.lrcol.t svg{left:14px}
+.lrtrk{position:absolute;left:44px;top:325px;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='10'%3E%3Ccircle cx='9' cy='5' r='3.9' fill='none' stroke='%23111' stroke-opacity='.26' stroke-width='1.2' stroke-dasharray='2 2.08'/%3E%3C/svg%3E") 0 0/18px 10px repeat-x}
+.lrfill{position:absolute;left:0;top:0;height:10px;background:radial-gradient(circle,var(--v) 4.6px,transparent 5.1px) 0 0/18px 10px repeat-x #fff}
+.lrrul{position:absolute;left:0;top:400px;width:1080px;height:200px;-webkit-mask-image:linear-gradient(90deg,transparent 6%,#000 30%,#000 70%,transparent 94%);mask-image:linear-gradient(90deg,transparent 6%,#000 30%,#000 70%,transparent 94%);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline:none}
+.lr.held .lrrul{cursor:grabbing}
+.lrrul canvas{position:absolute;left:0;top:118px;width:1080px;height:60px}
+.lrlens{width:112px;height:96px;border-radius:48px;background:#111;box-shadow:0 12px 24px -10px rgba(0,0,0,.4)}
+.lrrul:focus-visible .lrlens{outline:2px solid #111;outline-offset:4px}
+.lrn{position:absolute;left:0;top:0;width:80px;height:96px;line-height:96px;text-align:center;font-size:24px;letter-spacing:-.4px;font-variant-numeric:tabular-nums;transform-origin:50% 50%}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -159,8 +186,9 @@ main{padding:0 clamp(16px,3vw,32px) 48px}
   <h1 id="title">Today’s <i>picks</i></h1>
  </div>
  <p>Projects you can join online, alone or with classmates. A new set arrives every night at 3 AM. Save the ones you like and move them to "In progress" when you start.</p>
- <div class="days" id="days" aria-label="Digest day"></div>
+ <div class="days" id="days" aria-label="Digest day" hidden></div>
 </section>
+<section class="lrwrap" aria-label="Choose a day"><div class="lr" id="lr"></div><p class="lrcap">Drag, throw or tap a day to see its picks</p></section>
 
 <main>
  <div id="feed"></div>
@@ -331,6 +359,98 @@ function ribbon(tiles,intro){
   requestAnimationFrame(frame);
  });
 }
+
+/* ---- lens ruler: pick a day by flinging a ruler of days under an ink lens ---- */
+function lensRuler(){
+ const host=$("#lr");if(!host||!days.length)return;
+ const asc=[...days].reverse(),P=asc.length;          // page 1 = oldest day, page P = today
+ const dom=asc.map(x=>parse(x.date).getDate());
+ const FONT=[["01110","10001","10011","10101","11001","10001","01110"],["00100","01100","00100","00100","00100","00100","01110"],["01110","10001","00001","00010","00100","01000","11111"],["11110","00001","00001","01110","00001","00001","11110"],["00010","00110","01010","10010","11111","00010","00010"],["11111","10000","11110","00001","00001","10001","01110"],["00110","01000","10000","11110","10001","10001","01110"],["11111","00001","00010","00100","01000","01000","01000"],["01110","10001","10001","01110","10001","10001","01110"],["01110","10001","10001","01111","00001","00010","01100"]];
+ const glyph=dg=>`<svg viewBox="0 0 100 140" aria-hidden="true">${FONT[dg].flatMap((row,y)=>[...row].map((b,x)=>b==="1"?`<circle cx="${x*20+10}" cy="${y*20+10}" r="7.2" fill="#111"/>`:"")).join("")}</svg>`;
+ const drum=cls=>`<div class="abs lrcol ${cls}">${[0,1,2,3,4,5,6,7,8,9,0].map(dg=>`<div>${glyph(dg)}</div>`).join("")}</div>`;
+ const TR=Math.min(P,24)*18;
+ host.innerHTML=`<div class="lrs"><div class="lrcard"><div class="lrc l" id="lrT">Today</div><div class="lrc r" id="lrChip"></div>
+  <div class="lrodo">${drum("t")}${drum("u")}</div><div class="lrtrk" style="width:${TR}px"><div class="lrfill"></div></div></div>
+  <div class="lrrul" tabindex="0" role="slider" aria-label="Digest day" aria-valuemin="1" aria-valuemax="${P}">
+   <div class="abs lrlens"></div><div>${asc.map(x=>`<div class="abs lrn">${parse(x.date).getDate()}</div>`).join("")}</div><canvas width="2160" height="120"></canvas></div></div>`;
+ const stg=host.querySelector(".lrs"),rul=host.querySelector(".lrrul"),lens=host.querySelector(".lrlens"),nums=[...host.querySelectorAll(".lrn")],cv=host.querySelector("canvas"),tk=cv.getContext("2d");
+ const [tensEl,unitsEl]=host.querySelectorAll(".lrcol"),fill=host.querySelector(".lrfill");
+ const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,t)=>a+(b-a)*t,eIO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+ const CX=540,mapX=d=>Math.sign(d)*(62*Math.abs(d)+40*(1-Math.exp(-Math.abs(d)*1.25))),mapS=d=>1+1.15*Math.exp(-d*d/.42);
+ const DRAG_PX=100,HIT_PX=56,TAP_TAU=.13,THROW_TAU=.3,MAX_THROW=40,EPS=1e-4;
+ let sc=1;
+ const fit=()=>{const w=host.parentElement.clientWidth;sc=Math.min(.7,w/760);stg.style.transform=`translateX(-50%) scale(${sc})`;host.style.height=600*sc+"px"};
+ fit();new ResizeObserver(fit).observe(host.parentElement);
+ const INK=[17,17,17],HOT=[196,82,63];
+ function paint(c,v){
+  const sp=Math.abs(v);
+  nums.forEach((el,i)=>{const d=i+1-c;if(Math.abs(d)>7.5){el.style.opacity="0";return}
+   const s=mapS(d),w=Math.exp(-d*d/.3),g=Math.round(lerp(150,255,w));
+   el.style.opacity=String(lerp(lerp(.9,.25,clamp(Math.abs(d)/5)),1,w));
+   el.style.color=w>.5?`rgb(${g},${g},${g})`:"#111";
+   el.style.transform=`translate(${CX+mapX(d)-40}px,0) scale(${s*(1+Math.min(sp,14)*.02)},${s})`;
+   el.style.filter=sp>1.5?`blur(${Math.min(5,sp*.22)*(1-w*.5)}px)`:"none"});
+  const lw=112+Math.min(sp,14)*5,click=Math.pow(Math.abs(Math.cos(Math.PI*c)),8)*(sp>.3?1:0);
+  lens.style.width=lw+"px";lens.style.transform=`translate(${CX-lw/2-clamp(v,-14,14)*1.2}px,${click*-1.5}px)`;
+  tk.setTransform(2,0,0,2,0,0);tk.clearRect(0,0,1080,60);
+  const wide=Math.min(sp,14)*.4;
+  for(let k=Math.floor((c-8)*5);k<=(c+8)*5;k++){const n=k/5;if(n<1||n>P)continue;
+   const d=n-c,x=CX+mapX(d),maj=k%5===0,w=Math.exp(-d*d/1.4),h=(maj?14:7)+20*w,far=lerp(1,.35,clamp(Math.abs(d)/6)),hot=Math.exp(-d*d/.012),a=lerp((maj?.8:.36)*far,1,hot),lit=h/6.8;
+   const rgb=INK.map((v0,i)=>Math.round(lerp(v0,HOT[i],hot))).join(",");
+   for(let r=0;r<5;r++){const y=6+3.4+r*10,on=clamp(lit-r);
+    if(on<1){tk.fillStyle=`rgba(17,17,17,${.24*far*(1-on)})`;tk.beginPath();tk.arc(x,y,1.2,0,Math.PI*2);tk.fill()}
+    if(on>0){const rr=3.4*on;tk.fillStyle=`rgba(${rgb},${a})`;tk.beginPath();tk.roundRect(x-rr-wide*on/2,y-rr,2*rr+wide*on,2*rr,rr);tk.fill()}}}
+  // the counter shows the day of the month, rolling between days
+  const i0=clamp(Math.floor(c)-1,0,P-1),f=clamp(c-Math.floor(c)),a0=dom[i0],a1=i0+1<P?(dom[i0+1]>a0?dom[i0+1]:a0+1):a0+1;
+  const val=lerp(a0,a1,c<1?0:c>P?0:f)+(c<1?0:0);
+  const u=((val%10)+10)%10,tens=Math.floor(val/10)+(u>9?eIO(u-9):0);
+  unitsEl.style.transform=`translate(124px,${-u*204}px)`;tensEl.style.transform=`translate(0,${-tens*204}px)`;
+  unitsEl.style.filter=sp>1?`blur(${Math.min(10,sp*.7)}px)`:"none";
+  fill.style.width=TR*clamp(c,0,Math.min(P,24))/Math.min(P,24)+"px";
+ }
+ const clampPage=n=>clamp(n,1,P);
+ const glideTo=(ts,c,v,target,tau=TAP_TAU)=>{const A=c-target;return{ts,target,A,B:v+A/tau,tau}};
+ const release=(ts,c,v)=>{v=clamp(v,-MAX_THROW,MAX_THROW);const tau=TAP_TAU+(THROW_TAU-TAP_TAU)*clamp(Math.abs(v)/6),aim=Math.round(c+v*tau),target=clampPage(aim);
+  if(aim!==target){const A=c-target,bMax=.4*Math.E/tau,out=target===P?1:-1,lim=Math.max(0,bMax-out*A/tau);if(out*v>lim)v=out*lim}return glideTo(ts,c,v,target,tau)};
+ const glideAt=(g,t)=>{const u=Math.max(0,t-g.ts),e=Math.exp(-u/g.tau),off=(g.A+g.B*u)*e,v=(g.B-(g.A+g.B*u)/g.tau)*e,done=Math.abs(off)<EPS&&Math.abs(v)<EPS*10;return done?{c:g.target,v:0,done}:{c:g.target+off,v,done}};
+ const band=raw=>raw<1?1-.6*(1-raw)/(1+(1-raw)):raw>P?P+.6*(raw-P)/(1+(raw-P)):raw;
+ const unband=c=>{if(c<1){const y=(1-c)/.6;return 1-y/(1-y)}if(c>P){const y=(c-P)/.6;return P+y/(1-y)}return c};
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches,nowS=()=>performance.now()/1000;
+ let c=asc.findIndex(x=>x.date===day)+1||P,v=0,glide=null,drag=null,samples=[],shown=-1,raf=0;
+ function label(n){const x=asc[n-1],d=parse(x.date);$("#lrT").textContent=n===P?"Today":"Day";$("#lrChip").textContent=d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});rul.setAttribute("aria-valuenow",n);rul.setAttribute("aria-valuetext",d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}))}
+ function settle(n){const date=asc[n-1].date;if(date===day)return;day=date;batches=1;draw();const g=document.querySelector(".grid");g&&ribbon([...g.querySelectorAll(".tile")],false)}
+ function frame(){
+  const now=nowS();
+  if(glide){const g=glideAt(glide,now);c=g.c;v=g.v;if(g.done){glide=null;settle(Math.round(c))}}
+  else if(drag){samples=samples.filter(s=>s.t>=now-.1);const s0=samples[0];v=s0&&now-s0.t>.008?(c-s0.c)/(now-s0.t):0}
+  else v=0;
+  paint(c,reduce?0:v);
+  const r=clampPage(Math.round(c));if(r!==shown){shown=r;label(r)}
+  raf=(glide||drag)?requestAnimationFrame(frame):0;
+ }
+ const kick=()=>{if(!raf)raf=requestAnimationFrame(frame)};
+ const goTo=n=>{const t=clampPage(n);if(reduce){c=t;frame();settle(t);return}glide=glideTo(nowS(),c,v,t);kick()};
+ rul.addEventListener("pointerdown",e=>{if(e.button!==0||drag)return;
+  if(glide){const g=glideAt(glide,nowS());c=g.c;v=g.v;glide=null}
+  drag={id:e.pointerId,x0:e.clientX,raw0:unband(c),moved:0,at:nowS()};samples=[{t:nowS(),c}];rul.setPointerCapture(e.pointerId);host.classList.add("held");kick()});
+ rul.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==drag.id)return;const dx=(e.clientX-drag.x0)/sc;drag.moved=Math.max(drag.moved,Math.abs(e.clientX-drag.x0));c=band(drag.raw0-dx/DRAG_PX);samples.push({t:nowS(),c})});
+ const up=e=>{if(!drag||e.pointerId!==drag.id)return;
+  const tap=e.type==="pointerup"&&drag.moved<6&&nowS()-drag.at<.5;drag=null;host.classList.remove("held");
+  if(rul.hasPointerCapture(e.pointerId))rul.releasePointerCapture(e.pointerId);
+  if(tap){const r=stg.getBoundingClientRect(),x=(e.clientX-r.left)/(r.width/1080);let best=Math.round(c),bd=Infinity;
+   for(let n=1;n<=P;n++){const dd=Math.abs(CX+mapX(n-c)-x);if(dd<bd){bd=dd;best=n}}return goTo(bd<=HIT_PX?best:Math.round(c))}
+  if(reduce)return goTo(Math.round(c));
+  const now=nowS();samples=samples.filter(s=>s.t>=now-.1);const s0=samples[0],vv=s0&&now-s0.t>.008?(c-s0.c)/(now-s0.t):0;
+  glide=release(now,c,vv);kick()};
+ rul.addEventListener("pointerup",up);rul.addEventListener("pointercancel",up);
+ rul.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const at=glide?glide.target:Math.round(c);
+  const step={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1,PageUp:5,PageDown:-5};let n=null;
+  if(e.key in step)n=at+step[e.key];else if(e.key==="Home")n=1;else if(e.key==="End")n=P;if(n===null)return;
+  e.preventDefault();if(drag)return;if(glide){const g=glideAt(glide,nowS());c=g.c;v=g.v}goTo(n)});
+ const start=()=>{paint(c,0);label(Math.round(c))};
+ (document.fonts?.load?Promise.race([document.fonts.load('500 24px "Host Grotesk"'),new Promise(r=>setTimeout(r,3000))]):Promise.resolve()).then(start);
+ start();
+}
 function loadMore(){
  if(reserve().length<=(batches-1)*BATCH){ask();return}
  batches++;draw();
@@ -444,6 +564,7 @@ document.addEventListener("submit",e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")hide()});
 /*PICKER*/
 draw();
+lensRuler();
 if(location.hash!=="#library")ribbon([...document.querySelectorAll(".grid")[0]?.querySelectorAll(".tile")||[]],true);
 if(location.hash==="#library")openLibrary(null);
 })();
