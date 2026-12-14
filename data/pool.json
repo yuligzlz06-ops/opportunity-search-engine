@@ -301,5 +301,117 @@
   "fit": "Smaller fields than Kaggle, so a good placing is more reachable while you build your data portfolio.",
   "link": "https://zindi.africa/competitions",
   "added": "2026-12-13"
+ },
+ {
+  "id": "cloud9-jetbrains-hackathon",
+  "name": "Cloud9 x JetBrains: Sky's The Limit Hackathon",
+  "org": "Cloud9 and JetBrains (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Technology",
+   "Data",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team, adults",
+  "deadline": "2027-01-12",
+  "when": "Submissions close",
+  "what": "Build esports tools for scouting and drafting in VALORANT or League of Legends using official GRID data. $25,000 in prizes.",
+  "fit": "A fun data project: turning match data into decisions is the same thinking as demand analysis.",
+  "link": "https://cloud9.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/large.png",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "pico-space-program",
+  "name": "Build with AI: PICO Space Program",
+  "org": "PICO and XR Bootcamp (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "AI",
+   "Technology"
+  ],
+  "format": "Online, no headset needed",
+  "team": "Solo or team, 18+ (check the eligible country list)",
+  "deadline": "2027-02-01",
+  "when": "Submissions close",
+  "what": "Use AI agents and the PICO tools to build spatial (XR) apps. $51,000 in prizes across 30+ categories.",
+  "fit": "A chance to try building with AI agents in a new medium; check that Mexico is on the country list first.",
+  "link": "https://pico-space-program.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/142/419/datas/large.png",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "innovart-2027",
+  "name": "InnovArt 2027: Art and Technology Hack Day",
+  "org": "InnovArt (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Technology",
+   "Education"
+  ],
+  "format": "Online",
+  "team": "Solo or team, all ages and backgrounds",
+  "deadline": "2027-01-02",
+  "when": "Submissions close (9 AM PST)",
+  "what": "A short, beginner-friendly hackathon mixing art and technology.",
+  "fit": "A light holiday warm-up if you want a first hackathon on your profile.",
+  "link": "https://innovart2027.devpost.com/",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "imc-prosperity-5",
+  "name": "IMC Prosperity 5",
+  "org": "IMC Trading",
+  "type": "Trading challenge",
+  "sectors": [
+   "Finance",
+   "Fintech",
+   "Data"
+  ],
+  "format": "Online, five rounds",
+  "team": "Teams of 1 to 5 university students",
+  "deadline": "",
+  "when": "Registration usually opens in Q1; the last edition ran in April",
+  "what": "IMC's global algorithmic and manual trading game. The last edition drew about 18,800 teams with a $50,000 prize pool.",
+  "fit": "The best-known finance and quant challenge for students; your forecasting skills fit well. Watch for the 2027 sign-up.",
+  "link": "https://prosperity.imc.com/",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "rotman-itc-2027",
+  "name": "Rotman International Trading Competition 2027",
+  "org": "Rotman School of Management, University of Toronto",
+  "type": "Trading challenge",
+  "sectors": [
+   "Finance",
+   "Fintech"
+  ],
+  "format": "In person in Toronto, Feb 18 to 20",
+  "team": "University team, 40+ universities",
+  "deadline": "",
+  "when": "Ask your university whether Tec sends a team",
+  "what": "Simulated trading cases on sales and trading, risk and market making against teams from around the world.",
+  "fit": "A big finance credential if Tec enters a team; worth asking the finance faculty.",
+  "link": "https://www.rotman.utoronto.ca/faculty-and-research/education-labs/bmo-financial-group-finance-research-and-trading-lab/rotman-international-trading-competition/",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "climatelaunchpad",
+  "name": "ClimateLaunchpad",
+  "org": "Climate KIC",
+  "type": "Startup / innovation competition",
+  "sectors": [
+   "Sustainability",
+   "Climate"
+  ],
+  "format": "Online course and bootcamp, then regional and global finals",
+  "team": "A team with an early green business idea",
+  "deadline": "",
+  "when": "Deadlines vary by country; check the calendar for Mexico",
+  "what": "The world's largest green business ideas competition: free, no equity, with coaching and pitch training.",
+  "fit": "If you and classmates have a climate idea, like a greener logistics or packaging fix, this gives free coaching and a pitch stage.",
+  "link": "https://climatelaunchpad.org/competition/",
+  "added": "2026-12-14"
  }
 ]

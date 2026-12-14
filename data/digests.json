@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-14",
+  "picks": [
+   {
+    "id": "wids-datathon-2027",
+    "name": "WiDS Datathon 2027",
+    "org": "Women in Data Science (WiDS Worldwide, Stanford roots)",
+    "type": "Data challenge",
+    "sectors": [
+     "Data",
+     "AI",
+     "Sustainability"
+    ],
+    "format": "Online, on Kaggle",
+    "team": "Solo or a team, open to all levels worldwide",
+    "deadline": "",
+    "when": "The 2027 challenge (a water theme) is announced in January; join the list now",
+    "what": "A global datathon on a real-world dataset, this year about water. It comes with workshops and a big community of women in data.",
+    "fit": "Forecasting and data work like your Pfizer sell-in and inventory analysis, on a climate topic, with a name recruiters recognise.",
+    "link": "https://www.widsworldwide.org/learn/datathon/",
+    "image": "https://www.widsworldwide.org/wp-content/uploads/2023/09/datathon-0-00-02-22.jpg"
+   },
+   {
+    "id": "swift-student-challenge-2027",
+    "name": "Swift Student Challenge 2027",
+    "org": "Apple",
+    "type": "App challenge",
+    "sectors": [
+     "Technology",
+     "Education"
+    ],
+    "format": "Online submission",
+    "team": "Solo, students worldwide",
+    "deadline": "2027-02-28",
+    "when": "Submissions open Feb 8 and close Feb 28",
+    "what": "Build an interactive app playground in Swift on any topic you care about. Winners get recognition from Apple and the top entries are invited to Cupertino.",
+    "fit": "You have December and January free to learn Swift and build a small app, for example an inventory or supply chain visualiser. An Apple award stands out on any CV.",
+    "link": "https://developer.apple.com/swift-student-challenge/",
+    "image": "https://developer.apple.com/news/images/og/ssc-27-launch-og.jpg"
+   },
+   {
+    "id": "tools-competition-2027",
+    "name": "Learning Engineering Tools Competition",
+    "org": "The Learning Agency and partners",
+    "type": "Startup / innovation competition",
+    "sectors": [
+     "Education",
+     "AI",
+     "Social impact"
+    ],
+    "format": "Online proposals",
+    "team": "A team or solo; open to educators, researchers, students and innovators",
+    "deadline": "2027-01-21",
+    "when": "Phase II proposals due",
+    "what": "Propose a tech tool that improves learning, often with AI. Awards range from $50K to $300K to build it.",
+    "fit": "Education plus AI, two of your sectors. Even a well-built proposal is a strong product and pitch exercise to show.",
+    "link": "https://tools-competition.org/"
+   },
+   {
+    "id": "fne-remote-volunteer",
+    "name": "Remote volunteering with FNE International",
+    "org": "FNE International",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Social impact",
+     "Education"
+    ],
+    "format": "Remote, flexible",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Rolling, apply any time",
+    "what": "Help communities in Nicaragua, Peru and the Dominican Republic with English/Spanish translation (2 to 4 hours a week), grant writing, social media, tutoring or admin.",
+    "fit": "Your bilingual skills make a real difference here, and grant writing is a skill that carries over to consulting and business cases.",
+    "link": "https://www.fneinternational.org/get-involved/remote",
+    "image": "https://www.fneinternational.org/hero.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "picks": [
    {
