@@ -17,4 +17,6 @@ Live page: https://yuligzlz06-ops.github.io/opportunity-search-engine/
 ]}
 ```
 
+Other sections read `data/jobs.json`, `data/ideas.json` and `data/clubs.json`. The `type` field can be any label; the board makes a filter chip for each one.
+
 Commit to `main` and GitHub Pages republishes the page in about a minute.

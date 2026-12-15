@@ -1,5 +1,131 @@
 [
  {
+  "date": "2026-12-15",
+  "picks": [
+   {
+    "id": "apru-gh-2027",
+    "name": "APRU Global Health Virtual Case Competition 2027",
+    "org": "Association of Pacific Rim Universities (APRU)",
+    "type": "Case competition",
+    "sectors": [
+     "Health",
+     "Pharma"
+    ],
+    "format": "Virtual: register, then submit a video of up to 10 minutes",
+    "team": "3 to 6, all from APRU member universities (Tec de Monterrey is a member)",
+    "deadline": "2027-05-01",
+    "when": "Team registration closes at 11:59 pm Pacific time. The video is due June 15, 2027.",
+    "what": "Teams solve a global health case and send a short recorded pitch. Free to enter; the 2026 prize was USD 1,000.",
+    "fit": "Health and pharma consulting case, fully online, and it finishes before your exchange.",
+    "link": "https://www.apru.org/event/the-12th-annual-apru-global-health-virtual-case-competition-2027/"
+   },
+   {
+    "id": "talent-hack-2027",
+    "name": "Talent Hackathon 2027",
+    "org": "Genius Arena / Talent Land México",
+    "type": "Hackathon",
+    "sectors": [
+     "Health",
+     "Finance",
+     "Data / AI"
+    ],
+    "format": "Online first phase, then in person April 27 to 29, 2027 at Talent Land México",
+    "team": "3 to 5",
+    "deadline": "2027-03-21",
+    "when": "Registration and team building run Feb 5 to Mar 21. Phase 1 work is due Apr 15.",
+    "what": "Eight company challenges, each with a MXN 100,000 prize. Salud Digna asks for real-time AI and prediction for its clinics.",
+    "fit": "The Salud Digna challenge is a health operations problem, close to your industrial engineering and data skills.",
+    "link": "https://genius-arena.com/challenges/talent-hackathon-2027"
+   },
+   {
+    "id": "gsc-2027",
+    "name": "Global Scaling Challenge 2027",
+    "org": "University of New Mexico",
+    "type": "Case competition",
+    "sectors": [
+     "Startups",
+     "Strategy"
+    ],
+    "format": "Regional qualifiers (one for the Americas), then a final",
+    "team": "Up to 2 teams per school, each with a faculty mentor",
+    "deadline": "2027-02-10",
+    "when": "Team forms are due. Schools are asked to register by Jan 15, first come first served.",
+    "what": "Teams build a plan to scale a real startup. Awards total more than USD 40,000.",
+    "fit": "Strategy work for a real company. You need a professor at the Tec to act as mentor.",
+    "link": "https://business.unm.edu/global-scaling-challenge/team-registration.html"
+   },
+   {
+    "id": "ifama-2027",
+    "name": "IFAMA Global Student Case Competition 2027",
+    "org": "International Food and Agribusiness Management Association",
+    "type": "Case competition",
+    "sectors": [
+     "Agribusiness",
+     "Supply chain"
+    ],
+    "format": "In person in Lima, Peru (ESAN), June 19 to 24, 2027. New Spanish-language track.",
+    "team": "3 to 5 with an advisor (individuals can join a team)",
+    "deadline": "2027-04-15",
+    "when": "Application deadline. Every member needs a current IFAMA membership, which costs money.",
+    "what": "Live cases on food and agribusiness companies, with a prep workshop on March 12.",
+    "fit": "Supply chain and operations case in Spanish, but it needs travel and a membership fee.",
+    "link": "https://www.ifama.org/2027-Case-Competition"
+   },
+   {
+    "id": "hult-2027",
+    "name": "Hult Prize 2026–27",
+    "org": "Hult Prize Foundation",
+    "type": "Startup / social impact",
+    "sectors": [
+     "Social impact",
+     "Startups"
+    ],
+    "format": "Campus round, then regional and global rounds",
+    "team": "2 to 4, all enrolled, 18 or older by Feb 28, 2027",
+    "deadline": "",
+    "when": "Tec Monterrey posted a campus round for Feb 13, 2027 on Instagram. Not confirmed for Santa Fe.",
+    "what": "Build a social impact startup and pitch it. The top prize is USD 1 million.",
+    "fit": "Good story for consulting interviews if your team takes a health or access problem.",
+    "link": "https://www.hultprize.org/register"
+   },
+   {
+    "id": "brandstorm-2027",
+    "name": "L'Oréal Brandstorm 2027",
+    "org": "L'Oréal",
+    "type": "Case competition",
+    "sectors": [
+     "Health",
+     "Beauty",
+     "AI"
+    ],
+    "format": "Online, with an NVIDIA AI certification in spring 2027",
+    "team": "3, ages 18 to 30",
+    "deadline": "",
+    "when": "Dates depend on the country. The Mexico deadline is not confirmed yet.",
+    "what": "This year's mission is skin health using AI.",
+    "fit": "Brand strategy plus AI, a known name on a consulting CV.",
+    "link": "https://brandstorm.loreal.com/"
+   },
+   {
+    "id": "wids-2027",
+    "name": "WiDS Datathon 2027",
+    "org": "Women in Data Science (Stanford)",
+    "type": "Datathon",
+    "sectors": [
+     "Data / AI",
+     "Water"
+    ],
+    "format": "Online, on Kaggle",
+    "team": "Individuals or teams, all levels welcome",
+    "deadline": "",
+    "when": "Full details and the dataset come out in January 2027. Last year it ran Jan 27 to May 1.",
+    "what": "A data challenge on global water and sanitation.",
+    "fit": "Shows Python and modeling skills, and you can do it from home.",
+    "link": "https://www.widsworldwide.org/learn/datathon/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "picks": [
    {

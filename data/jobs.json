@@ -1,0 +1,54 @@
+[
+ {
+  "id": "mck-ba-intern",
+  "name": "Business Analyst Intern (10 to 12 month program)",
+  "org": "McKinsey & Company",
+  "kind": "Internship",
+  "place": "Mexico City or Monterrey, part time while you study",
+  "deadline": "",
+  "when": "No closing date posted. Recruiting pauses Dec 18 to Jan 4.",
+  "who": "Students graduating between Dec 2027 and Jul 2028",
+  "fit": "You fit the graduation window. The 10 to 12 months overlap your exchange, so ask whether it can start in January 2028.",
+  "status": "open",
+  "link": "https://www.mckinsey.com/careers/search-jobs/jobs/businessanalystintern10-12monthprogram-49706"
+ },
+ {
+  "id": "zs-intern",
+  "name": "Internships at ZS",
+  "org": "ZS Associates",
+  "kind": "Internship",
+  "place": "Several offices; Mexico openings not confirmed",
+  "deadline": "",
+  "when": "Check the page for current roles.",
+  "who": "University students",
+  "fit": "ZS does consulting for pharma and health companies, close to your interest.",
+  "status": "check",
+  "link": "https://www.zs.com/careers/find-your-path/internships"
+ },
+ {
+  "id": "promeritum",
+  "name": "Pro Meritum job board",
+  "org": "Pro Meritum",
+  "kind": "Job board",
+  "place": "Mexico, many in CDMX",
+  "deadline": "",
+  "when": "New postings each week.",
+  "who": "Students and recent graduates",
+  "fit": "Lists internships open to industrial engineering students.",
+  "status": "board",
+  "link": "https://vacantes.promeritum.org.mx/"
+ },
+ {
+  "id": "schneider-early",
+  "name": "Early careers and internships",
+  "org": "Schneider Electric",
+  "kind": "Internship",
+  "place": "Global, with Mexico programs",
+  "deadline": "",
+  "when": "Check the page for current roles.",
+  "who": "University students",
+  "fit": "Operations and supply chain projects at a large manufacturer.",
+  "status": "check",
+  "link": "https://careers.se.com/early-careers?lang=es-ES"
+ }
+]

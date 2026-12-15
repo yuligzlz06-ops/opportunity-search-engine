@@ -1,0 +1,74 @@
+[
+ {
+  "id": "rest-dash",
+  "name": "KPI dashboards for small restaurants",
+  "skill": "Excel, Power BI",
+  "effort": 2,
+  "speed": "Fast",
+  "what": "Build a simple sales, waste and inventory tracker for a local restaurant, like the one you already know from your restaurant job.",
+  "first": "List 5 restaurants near you and write a one-page sample dashboard to show them."
+ },
+ {
+  "id": "pharma-forecast",
+  "name": "Inventory and forecast templates for pharmacies",
+  "skill": "Excel, Python",
+  "effort": 3,
+  "speed": "Medium",
+  "what": "Small pharmacies and distributors run out of stock or over-order. A reorder-point template fixes that.",
+  "first": "Build the template with fake data so you have something to show."
+ },
+ {
+  "id": "tutor",
+  "name": "Tutoring in statistics and optimization",
+  "skill": "Minitab, Gurobi, Python",
+  "effort": 1,
+  "speed": "Fast",
+  "what": "Help students in earlier semesters with the courses you already passed.",
+  "first": "Post in your class groups with the 3 subjects you can teach and your free hours."
+ },
+ {
+  "id": "templates",
+  "name": "Sell Notion or Excel planner templates",
+  "skill": "Notion, Excel",
+  "effort": 2,
+  "speed": "Slow",
+  "what": "Turn the planners you use for school into templates other students can buy.",
+  "first": "Clean up one planner you already use and take three screenshots of it."
+ },
+ {
+  "id": "freelance-data",
+  "name": "Freelance data cleaning and analysis",
+  "skill": "Excel, Python",
+  "effort": 2,
+  "speed": "Medium",
+  "what": "Small businesses post data clean-up and report jobs on freelance sites such as Workana and Upwork.",
+  "first": "Make a profile with two sample projects from your coursework."
+ },
+ {
+  "id": "research",
+  "name": "Paid research interviews and studies",
+  "skill": "Your time",
+  "effort": 1,
+  "speed": "Fast",
+  "what": "Market research firms pay students to answer studies and interviews.",
+  "first": "Sign up on one research panel and fill in your profile."
+ },
+ {
+  "id": "kaggle",
+  "name": "Kaggle competitions with prizes",
+  "skill": "Python, modeling",
+  "effort": 3,
+  "speed": "Slow",
+  "what": "Some data competitions pay prizes, and a good rank is a strong line on a CV.",
+  "first": "Join the WiDS Datathon in January and finish one baseline model."
+ },
+ {
+  "id": "translate",
+  "name": "English to Spanish translation",
+  "skill": "English",
+  "effort": 1,
+  "speed": "Fast",
+  "what": "Translate documents, subtitles or product pages for clients who need both languages.",
+  "first": "Translate one short sample page to use as your example."
+ }
+]
