@@ -1,5 +1,104 @@
 [
  {
+  "date": "2026-12-15",
+  "picks": [
+   {
+    "id": "kaggle-engineering-agent-harness",
+    "name": "Agent Harness on Physical-Engineering's Last Exam",
+    "org": "Google (on Kaggle)",
+    "type": "Hackathon",
+    "sectors": [
+     "AI",
+     "Technology",
+     "Engineering"
+    ],
+    "format": "Online",
+    "team": "Solo or team, on Kaggle",
+    "deadline": "",
+    "when": "About 3 weeks left (closes in early January); check the timeline on the page",
+    "what": "Build an open-source AI agent that solves 85 expert-reviewed structural, civil, electrical and mechanical engineering tasks. The top 100 move to a second stage. $400,000 in prizes.",
+    "fit": "Your two strengths in one: you're an engineer and you've built an AI agent (GEPP). A good write-up here is a strong portfolio piece even without a prize.",
+    "link": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+    "image": "https://www.kaggle.com/open-graph/images/Competitions/178013"
+   },
+   {
+    "id": "kaggle-territorial-convergence",
+    "name": "Territorial Convergence: Ahead of the Impact",
+    "org": "Kaggle community competition",
+    "type": "Data challenge",
+    "sectors": [
+     "Health",
+     "Data",
+     "Climate"
+    ],
+    "format": "Online",
+    "team": "Solo or team",
+    "deadline": "",
+    "when": "About 4 months left; check the timeline on the page",
+    "what": "Forecast dengue and malaria cases, plus floods and other emergencies, in Colombia's 1,121 municipalities 1 to 3 months ahead, using 18 years of data.",
+    "fit": "Forecasting is what you do at Pfizer, and this is a Latin American health and climate problem, so it's a story that fits your CV well.",
+    "link": "https://www.kaggle.com/competitions/territorial-convergence-ahead-of-impact",
+    "image": "https://www.kaggle.com/open-graph/images/Competitions/182568"
+   },
+   {
+    "id": "youthx-campus-challenge-2027",
+    "name": "YouthX Global Campus Innovation Challenge 2027",
+    "org": "Unicorn Next",
+    "type": "Startup / innovation competition",
+    "sectors": [
+     "Technology",
+     "Sustainability",
+     "Health",
+     "Social impact"
+    ],
+    "format": "Online, with a Grand Finale in London and online in April 2027",
+    "team": "Teams of 1 to 5 university students aged 18 to 25",
+    "deadline": "2026-12-31",
+    "when": "Express interest by Dec 17, then submit your entry by Dec 31",
+    "what": "A free global challenge with three tracks: Technology & AI, Sustainability & Climate, and Health & Social Innovation. Shortlisted teams get 8 weeks of mentorship before the finale.",
+    "fit": "A quick entry now while you have free time, with mentorship through spring. Tell them you're interested by Dec 17 first.",
+    "link": "https://unicornnext.com/youthx/",
+    "image": "https://unicornnext.com/wp-content/uploads/2026/11/share-youthx.jpg"
+   },
+   {
+    "id": "mit-climate-energy-prize-2027",
+    "name": "MIT Climate & Energy Prize 2026-27",
+    "org": "MIT",
+    "type": "Startup / innovation competition",
+    "sectors": [
+     "Sustainability",
+     "Climate",
+     "Energy"
+    ],
+    "format": "Online application; semifinals in Boston, Munich or Singapore, final at MIT in April",
+    "team": "At least 2 people, more than half of them current students, from any university",
+    "deadline": "2027-01-04",
+    "when": "Regular applications close",
+    "what": "A student startup competition for climate tech and energy ideas. You submit startup information, a pitch deck and a video pitch.",
+    "fit": "If you and classmates have a climate idea, like greener logistics or less waste in a bottling line, this puts it in front of MIT judges.",
+    "link": "https://cep.mit.edu/apply"
+   },
+   {
+    "id": "informs-pro-bono-analytics",
+    "name": "INFORMS Pro Bono Analytics volunteering",
+    "org": "INFORMS",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Social impact",
+     "Data",
+     "Operations"
+    ],
+    "format": "Remote, on a project team",
+    "team": "Solo application; you join a team",
+    "deadline": "",
+    "when": "Rolling: apply for an open project",
+    "what": "Volunteer your analytics and operations research skills on real nonprofit projects. You apply, interview, and join a team with support from the program.",
+    "fit": "INFORMS is the main society for operations research, which is core to industrial engineering. It's the social pick today, and it lines up with your field.",
+    "link": "https://connect.informs.org/probonoanalytics/volunteers/volunteer-process"
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "picks": [
    {

@@ -413,5 +413,117 @@
   "fit": "If you and classmates have a climate idea, like a greener logistics or packaging fix, this gives free coaching and a pitch stage.",
   "link": "https://climatelaunchpad.org/competition/",
   "added": "2026-12-14"
+ },
+ {
+  "id": "global-sustainability-challenge-stanford",
+  "name": "Global Sustainability Challenge 2026-27",
+  "org": "Global Sustainability Challenge (Stanford-led network)",
+  "type": "Startup / innovation competition",
+  "sectors": [
+   "Sustainability",
+   "Climate"
+  ],
+  "format": "Online phases, Global Finale in Hangzhou (May 20 to 21)",
+  "team": "Teams of 1 to 6, at least one aged 18+",
+  "deadline": "",
+  "when": "Now in the Build phase (Dec to Feb); team sign-ups reportedly close Jan 15, so confirm on the page",
+  "what": "Build a sustainability solution on themes like energy, water, food and heat resilience. Prize pool over $35,000.",
+  "fit": "Mentoring and workshops on climate topics, with a Stanford name on it.",
+  "link": "https://www.globalsustainabilitychallenge.org/challenge-details/",
+  "image": "https://gsc-stanford.b-cdn.net/website-og-image.webp",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "kaggle-govtech-match",
+  "name": "GovTech Match AI Hackathon",
+  "org": "Red de Innovación Local (on Kaggle)",
+  "type": "Hackathon",
+  "sectors": [
+   "AI",
+   "Social impact",
+   "Government"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About 2 months left; check the page",
+  "what": "Build an AI agent that matches Latin American local governments with GovTech startups that can solve their problems. Top 3 present to governments.",
+  "fit": "An AI agent with real public-sector impact in Latin America.",
+  "link": "https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton",
+  "image": "https://www.kaggle.com/open-graph/images/Competitions/180254",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "kaggle-smart-buildings",
+  "name": "Smart Buildings Competition",
+  "org": "University of Washington (on Kaggle)",
+  "type": "Data challenge",
+  "sectors": [
+   "Sustainability",
+   "AI",
+   "Energy"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About a month left; check the page",
+  "what": "Train an efficient HVAC control system that works in buildings it hasn't seen. $40,000 in prizes.",
+  "fit": "Energy efficiency is an operations problem; good if you want a harder ML challenge.",
+  "link": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "google-ai-evaluation-course",
+  "name": "5-Day AI Evaluation Intensive Course",
+  "org": "Google (on Kaggle)",
+  "type": "Course",
+  "sectors": [
+   "AI",
+   "Technology"
+  ],
+  "format": "Online, Jan 25 to 29, 2027",
+  "team": "Solo, free",
+  "deadline": "2027-01-25",
+  "when": "Course starts",
+  "what": "A free 5-day course on how to evaluate AI models and agents, with a Kaggle badge.",
+  "fit": "A light, useful add-on for your AI agent work, and it fits before classes restart.",
+  "link": "https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "kaggle-employee-attrition",
+  "name": "Predicting Employee Attrition (Playground)",
+  "org": "Kaggle",
+  "type": "Data challenge",
+  "sectors": [
+   "Data",
+   "Business"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About 2 weeks left (ends around Jan 1)",
+  "what": "A beginner-friendly tabular prediction contest about which employees will leave.",
+  "fit": "A quick holiday warm-up to get a first Kaggle ranking.",
+  "link": "https://www.kaggle.com/competitions/playground-series-s6e12",
+  "added": "2026-12-15"
+ },
+ {
+  "id": "catchafire-volunteering",
+  "name": "Catchafire skills-based volunteering",
+  "org": "Catchafire",
+  "type": "Remote volunteering",
+  "sectors": [
+   "Social impact",
+   "Consulting"
+  ],
+  "format": "Remote, short projects or calls",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Rolling",
+  "what": "Pick short projects with nonprofits, like a financial model, a process map or a strategy call.",
+  "fit": "Small consulting-style projects you can finish in a few hours alongside Pfizer.",
+  "link": "https://www.catchafire.org/volunteer/",
+  "added": "2026-12-15"
  }
 ]
