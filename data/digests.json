@@ -1,5 +1,84 @@
 [
  {
+  "date": "2026-12-16",
+  "picks": [
+   {
+    "id": "loreal-brandstorm-2027",
+    "name": "L'Oréal Brandstorm 2027",
+    "org": "L'Oréal",
+    "type": "Company challenge",
+    "sectors": [
+     "Health",
+     "AI",
+     "Business"
+    ],
+    "format": "Online rounds, then local finals and an international final in Paris",
+    "team": "Teams of 3, ages 18 to 30, no experience needed",
+    "deadline": "",
+    "when": "Register now. Deadlines depend on your country and appear after sign-up (India's is Jan 13), so do it this week",
+    "what": "The 2027 mission: shape the future of skin health and beauty using AI and medical science. Everyone gets a certificate, local winners pitch in Paris, and the main prize is a job at L'Oréal.",
+    "fit": "A huge company challenge with health, AI and business strategy together. Your Pfizer health-industry experience is a real advantage, and a team of 3 classmates is easy to form.",
+    "link": "https://brandstorm.loreal.com/",
+    "image": "https://cdn.filestackcontent.com/Eg7mzRIzQauKzmp51hHk"
+   },
+   {
+    "id": "zyrelyx-global-ai-hackathon",
+    "name": "Zyrelyx Global AI Hackathon",
+    "org": "Zyrelyx (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "AI",
+     "Technology"
+    ],
+    "format": "Online",
+    "team": "Solo or team; students of legal age",
+    "deadline": "2026-12-31",
+    "when": "Submissions close (10:15 AM EST)",
+    "what": "Build a working AI agent or autonomous SaaS product, with source code, a walkthrough video and an architecture summary. $15,000 in prizes; winners announced Jan 9.",
+    "fit": "Two weeks over the holidays to turn your GEPP-style agent experience into a polished, public project.",
+    "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/996/562/datas/large.png"
+   },
+   {
+    "id": "arbiter-hacks-v1",
+    "name": "Arbiter Hacks V1",
+    "org": "Arbiter (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Sustainability",
+     "Technology"
+    ],
+    "format": "Online",
+    "team": "Solo or team, students",
+    "deadline": "2026-12-21",
+    "when": "Submissions close",
+    "what": "Two tracks: a General track, and a Theme track on reducing, sorting or recycling waste. $7,800 in prizes.",
+    "fit": "A quick sprint: a waste or recycling tool for a bottling line or warehouse is exactly the operations angle judges like. Only 5 days, so keep it small.",
+    "link": "https://arbiter-hacks-v1.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/large.jpg"
+   },
+   {
+    "id": "kiva-volunteer",
+    "name": "Kiva volunteer translator or editor",
+    "org": "Kiva",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Social impact",
+     "Fintech",
+     "Finance"
+    ],
+    "format": "Remote, on a computer",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Rolling; there can be a wait of several months before you're invited, so apply early",
+    "what": "Translate (Spanish to English) or edit the loan stories of small entrepreneurs on Kiva, the microlending platform. At least 2 hours a week for 6 months.",
+    "fit": "Today's social pick, and the most fintech one: you see microfinance from the inside, and your Spanish is exactly what they need.",
+    "link": "https://www.kiva.org/work-with-us/reviewers",
+    "image": "https://www.kiva.org/cms/kiva-og-image.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "picks": [
    {

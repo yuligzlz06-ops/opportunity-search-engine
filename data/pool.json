@@ -525,5 +525,115 @@
   "fit": "Small consulting-style projects you can finish in a few hours alongside Pfizer.",
   "link": "https://www.catchafire.org/volunteer/",
   "added": "2026-12-15"
+ },
+ {
+  "id": "syntax-hacks-2026",
+  "name": "Syntax Hacks 2026",
+  "org": "Syntax Hacks (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Technology"
+  ],
+  "format": "Online",
+  "team": "Solo or team, students",
+  "deadline": "2027-01-17",
+  "when": "Submissions close",
+  "what": "Build any software project and ship the link. Over $9,000 in prizes, including a Best Agent-Powered App award.",
+  "fit": "An open, low-pressure hackathon to finish a side project over the break.",
+  "link": "https://syntax-hacks-2026.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/379/datas/large.png",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "genhacks",
+  "name": "GenHacks",
+  "org": "GenHacks (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Health",
+   "Sustainability",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team, students",
+  "deadline": "2026-12-26",
+  "when": "Submissions close",
+  "what": "A beginner-friendly virtual hackathon with tracks including Healthcare & Environmental and AI & Agentic Systems.",
+  "fit": "A short holiday build with a health track.",
+  "link": "https://genhacks-open.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/large.png",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "talent-land-mexico-2027",
+  "name": "Talent Land México 2027",
+  "org": "Talent Land",
+  "type": "Event / hackathons",
+  "sectors": [
+   "Technology",
+   "AI"
+  ],
+  "format": "In person at Expo Santa Fe, CDMX, Apr 27 to 29",
+  "team": "Solo or with classmates",
+  "deadline": "",
+  "when": "Ticket sales are open; hackathon details usually come out closer to the date",
+  "what": "Mexico's biggest tech and talent festival (10th edition), with workshops, hackathons and recruiting by companies.",
+  "fit": "It's right next to your campus, and it's a good place to network for internships.",
+  "link": "https://talent-land.mx/",
+  "image": "https://talent-land.mx/og-default.jpg",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "kaggle-name-that-llm",
+  "name": "Name That LLM",
+  "org": "Kaggle",
+  "type": "Data challenge",
+  "sectors": [
+   "AI",
+   "Data"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About a month left; check the page",
+  "what": "Identify which AI model wrote a piece of text. $50,000 in prizes.",
+  "fit": "A modern NLP problem to learn how language models differ.",
+  "link": "https://www.kaggle.com/competitions/name-that-llm",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "kaggle-generalist-gaming-agent",
+  "name": "Generalist Gaming Agent",
+  "org": "GARC (on Kaggle)",
+  "type": "Data challenge",
+  "sectors": [
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About 2 months left; check the page",
+  "what": "Build an AI agent that can play games it has never seen. $50,000 in prizes.",
+  "fit": "A harder agent challenge if you want to push your AI agent skills.",
+  "link": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+  "added": "2026-12-16"
+ },
+ {
+  "id": "marshall-micc-2027",
+  "name": "Marshall International Case Competition 2027",
+  "org": "USC Marshall School of Business",
+  "type": "Case competition",
+  "sectors": [
+   "Consulting",
+   "Business"
+  ],
+  "format": "In person in Los Angeles, Feb 22 to 28",
+  "team": "University team, by invitation of the school",
+  "deadline": "",
+  "when": "Schools are invited; ask Tec's business school whether it has a spot",
+  "what": "A world-class international case competition where teams from top business schools solve real business problems under time pressure.",
+  "fit": "A prestigious consulting credential if Tec takes part.",
+  "link": "http://marshallinternationalcasecomp.com/",
+  "added": "2026-12-16"
  }
 ]
