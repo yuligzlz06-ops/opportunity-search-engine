@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yuli's departures board</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1a0f1f">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Departures">
 <meta name="claude:search" content="A private opportunity board that opens on a live dotted globe lit by the real sun at this moment, with city lights on the night side and glowing routes leaving Mexico City. Next to it, a split-flap countdown to the next deadline and the four after it. The globe can be dragged and fades as you scroll. Below: an airport-style departures board of case competitions and hackathons, a Today area with a top three, focus timer and drag-and-drop pipeline, and cards for jobs, ways to earn and student clubs.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -128,6 +136,7 @@ dialog[open] .pass{animation:print .55s cubic-bezier(.2,.9,.3,1.2)}
 .btn{border:0;border-radius:999px;padding:10px 16px;min-height:44px;font-weight:600;background:var(--rose);color:var(--bg);text-decoration:none;display:inline-flex;align-items:center;transition:transform .15s}
 .btn:active{transform:scale(.95)}
 .btn.dark{background:#1a0f1f;color:#fff}
+.calm{display:none;gap:8px;flex-basis:100%}.calm.on{display:flex;flex-wrap:wrap}
 .btn.ghost{background:transparent;border:1px solid currentColor;color:inherit}
 .x{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;border-radius:50%;background:#1a0f1f;color:#fff;font-size:22px;z-index:2}
 .barcode{height:56px;margin-top:16px;background:repeating-linear-gradient(90deg,#1a0f1f 0 2px,transparent 2px 4px,#1a0f1f 4px 7px,transparent 7px 9px,#1a0f1f 9px 10px,transparent 10px 13px)}
@@ -375,7 +384,9 @@ function openPass(id){
   <p>${esc(p.when)}</p><p>${esc(p.what)}</p><p class="fit"><b>Why it fits you:</b> ${esc(p.fit)}</p>
   <div class="acts"><a class="btn dark" href="${esc(p.link)}" target="_blank" rel="noopener">Official page</a>
   <button class="btn" data-go="${esc(p.id)}">${chosen===p.id?"Chosen · copy again":"I want this one"}</button>
-  <button class="btn ghost" data-f="${esc(p.id)}">${favs.includes(p.id)?"Saved":"Save to pipeline"}</button></div></div>
+  <button class="btn ghost" data-f="${esc(p.id)}">${favs.includes(p.id)?"Saved":"Save to pipeline"}</button>
+  ${live(p)?`<button class="btn ghost" data-cal aria-expanded="false" aria-controls="calm">Add to calendar</button>
+  <div class="calm" id="calm"><a class="btn dark" href="${esc(gcal(p))}" target="_blank" rel="noopener">Google Calendar</a><button class="btn dark" data-ics="${esc(p.id)}">Apple or Outlook</button></div>`:""}</div></div>
   <div class="stub"><div style="font-size:13px">Status</div><div style="font-weight:800;font-size:18px">${esc(l)}</div>
   <div style="font-size:13px;margin-top:14px">Days left</div><div class="big">${n===null?"TBC":n<0?"Closed":esc(n)}</div>
   <div style="font-size:13px;margin-top:14px">Code</div><div style="font-weight:700">${esc(code(p))}</div><div class="barcode"></div></div></div>`;
@@ -464,6 +475,21 @@ function drawCards(){
  $("#clubCards").innerHTML=clubs.map((c,i)=>`<article class="tilt" style="--i:${i}"><h3>${esc(c.name)}</h3><span class="org">${esc(c.where)}</span><p>${esc(c.what)}</p><div class="foot"><a class="btn ghost" href="${esc(c.link)}" target="_blank" rel="noopener">Their page</a></div></article>`).join("");
 }
 
+/* calendar */
+const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0");
+const dayAfter=x=>{const d=pd(x);d.setDate(d.getDate()+1);return d};
+const calNote=p=>[p.when,"Official page: "+p.link].filter(Boolean).join("\n\n");
+function gcal(p){const q=new URLSearchParams({action:"TEMPLATE",text:"Deadline: "+p.name,dates:ymd(pd(p.deadline))+"/"+ymd(dayAfter(p.deadline)),details:calNote(p)+"\n\nSet a reminder for one week before."});return "https://calendar.google.com/calendar/render?"+q}
+const icsEsc=t=>String(t||"").replace(/\\/g,"\\\\").replace(/\n/g,"\\n").replace(/([,;])/g,"\\$1");
+const fold=l=>{const o=[];while(l.length>60){o.push(l.slice(0,60));l=" "+l.slice(60)}o.push(l);return o.join("\r\n")};
+function ics(p){const stamp=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d+/,"");
+ const alarm=(tr,txt)=>["BEGIN:VALARM","ACTION:DISPLAY","TRIGGER:"+tr,"DESCRIPTION:"+icsEsc(txt),"END:VALARM"];
+ return ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Departures 2027//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT",
+  "UID:"+p.id+"@departures-2027","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+ymd(pd(p.deadline)),"DTEND;VALUE=DATE:"+ymd(dayAfter(p.deadline)),
+  "SUMMARY:"+icsEsc("Deadline: "+p.name),"DESCRIPTION:"+icsEsc(calNote(p)),"URL:"+p.link,"TRANSP:TRANSPARENT",
+  ...alarm("-P6DT15H","One week left: "+p.name),...alarm("-PT15H","Due tomorrow: "+p.name),"END:VEVENT","END:VCALENDAR"].map(fold).join("\r\n")+"\r\n"}
+function saveIcs(p){const u=URL.createObjectURL(new Blob([ics(p)],{type:"text/calendar;charset=utf-8"}));const a=document.createElement("a");a.href=u;a.download=p.id+".ics";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast("Open the file to add it, with reminders a week and a day before")}
+
 function drawAll(){drawTypes();drawRows();drawHeroBits();drawRunway();drawKan();drawCards();drawFocus();drawTimer()}
 
 document.addEventListener("click",async e=>{
@@ -476,6 +502,8 @@ document.addEventListener("click",async e=>{
   const msg=`I want to start "${p.name}". Please give me the full starter kit.`;
   try{await navigator.clipboard.writeText(msg);toast("Copied. Paste it in your chat with Claude.")}catch(err){toast("Tell Claude: "+msg)}openPass(p.id);return}
  if(t.id==="px"){$("#dlg").close();return}
+ if(t.hasAttribute("data-cal")){const m=$("#calm"),on=!m.classList.contains("on");m.classList.toggle("on",on);t.setAttribute("aria-expanded",on);return}
+ if(t.dataset.ics){const p=picks.find(x=>x.id===t.dataset.ics);if(p)saveIcs(p);return}
  if(t.classList.contains("row")){openPass(t.dataset.id);return}
  if(t.dataset.c!==undefined){const i=+t.dataset.c;focus.items[i].d=!focus.items[i].d;saveFocus();drawFocus();if(focus.items.every(x=>x.d&&x.t))toast("All three done. Great day.");return}
  if(t.id==="clearFocus"){focus.items=blank();saveFocus();drawFocus();return}
@@ -617,5 +645,6 @@ Promise.all([get("data/digests.json"),get("data/jobs.json"),get("data/ideas.json
 });
 }
 </script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>{try{navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}})</script>
 </body>
 </html>
