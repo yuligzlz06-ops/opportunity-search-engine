@@ -1,5 +1,5 @@
 // Keeps the board working offline. Page and data: network first, saved copy when offline.
-const CACHE = "departures-v1";
+const CACHE = "departures-v2";
 const CORE = ["./", "./index.html", "./manifest.webmanifest",
   "./data/digests.json", "./data/jobs.json", "./data/ideas.json", "./data/clubs.json",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
