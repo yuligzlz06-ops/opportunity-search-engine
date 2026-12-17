@@ -635,5 +635,113 @@
   "fit": "A prestigious consulting credential if Tec takes part.",
   "link": "http://marshallinternationalcasecomp.com/",
   "added": "2026-12-16"
+ },
+ {
+  "id": "mozilla-speaking-fast-slow",
+  "name": "Speaking Fast and Slow",
+  "org": "Mozilla Data Collective",
+  "type": "Data challenge",
+  "sectors": [
+   "AI",
+   "Data"
+  ],
+  "format": "Online",
+  "team": "Solo or team (check eligibility on the page)",
+  "deadline": "2027-01-19",
+  "when": "Competition ends",
+  "what": "Build a system that slows down English speech while keeping the speaker's voice natural. $10,000 in prizes.",
+  "fit": "A hands-on audio AI problem if you want to try something outside tabular data.",
+  "link": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "iom-innovation-challenge-2027",
+  "name": "Isle of Man Innovation Challenge 2027: Health and Social Care",
+  "org": "Digital Isle of Man",
+  "type": "Startup / innovation competition",
+  "sectors": [
+   "Health",
+   "Technology"
+  ],
+  "format": "Online application; finale on Jun 24, 2027",
+  "team": "Teams with a product idea or early product",
+  "deadline": "2027-02-26",
+  "when": "Applications close",
+  "what": "Propose digital solutions for health and social care in three themes: Working Smarter, Wellness and Home First. Finalists refine them with government and health experts.",
+  "fit": "Best if a team already has a working health app; otherwise use it as a model for how health systems buy innovation.",
+  "link": "https://www.digitalisleofman.com/innovation-challenge/",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "drivendata-flu-shot",
+  "name": "Flu Shot Learning (practice)",
+  "org": "DrivenData",
+  "type": "Data challenge",
+  "sectors": [
+   "Health",
+   "Data"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Open, about a year left",
+  "what": "A beginner practice competition: predict who got the flu vaccines from survey data.",
+  "fit": "A quick health-data warm-up for your portfolio.",
+  "link": "https://www.drivendata.org/competitions/66/flu-shot-learning/",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "drivendata-dengai",
+  "name": "DengAI: Predicting Disease Spread (practice)",
+  "org": "DrivenData",
+  "type": "Data challenge",
+  "sectors": [
+   "Health",
+   "Data",
+   "Climate"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Open, rolling",
+  "what": "Forecast weekly dengue cases from weather data in two cities.",
+  "fit": "Time-series forecasting practice, just like sell-in forecasting at Pfizer.",
+  "link": "https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "drivendata-whats-up-docs",
+  "name": "What's Up, Docs? Summarization with LLMs (practice)",
+  "org": "DrivenData",
+  "type": "Data challenge",
+  "sectors": [
+   "AI",
+   "Data"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Open, about a year left",
+  "what": "A beginner LLM practice competition: summarize social science research papers.",
+  "fit": "A gentle way to start working with LLMs in code.",
+  "link": "https://www.drivendata.org/competitions/297/whats-up-docs/",
+  "added": "2026-12-17"
+ },
+ {
+  "id": "kaggle-soccer-feature-hackathon",
+  "name": "Soccer Feature Design Hackathon",
+  "org": "Kaggle community",
+  "type": "Hackathon",
+  "sectors": [
+   "Data"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About 2 months left; check the page",
+  "what": "Turn play-by-play data from two providers into new performance metrics. $10,000 in prizes.",
+  "fit": "Fun data storytelling: designing metrics is like building KPIs for a business.",
+  "link": "https://www.kaggle.com/competitions/soccer-feature-design-hackathon",
+  "added": "2026-12-17"
  }
 ]

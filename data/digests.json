@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-17",
+  "picks": [
+   {
+    "id": "stellar-hacks-full-orbit",
+    "name": "Stellar Hacks: Full Orbit",
+    "org": "Stellar, run by Rise In",
+    "type": "Hackathon",
+    "sectors": [
+     "Fintech",
+     "Finance",
+     "Technology"
+    ],
+    "format": "Online, free",
+    "team": "Solo or team",
+    "deadline": "2026-12-29",
+    "when": "Submissions close",
+    "what": "Build anything on the Stellar payments network: a payments app, a tool for stablecoins, an agent that makes payments, and so on. $10,000 in XLM shared by the top 10.",
+    "fit": "Finally a real fintech pick. A simple payments or supplier-invoicing app would join your negotiation and wholesaler experience with modern payments, in under two weeks.",
+    "link": "https://www.risein.com/programs/stellar-hacks-full-orbit",
+    "image": "https://files.risein.com/programs/_2oya-program-1796997305499jpeg-Iy_vNeWV"
+   },
+   {
+    "id": "naspaa-simulation-2027",
+    "name": "NASPAA Student Simulation Competition 2027",
+    "org": "NASPAA",
+    "type": "Simulation competition",
+    "sectors": [
+     "Health",
+     "Operations",
+     "Consulting"
+    ],
+    "format": "Virtual, over several competition days",
+    "team": "Students nominated by their school; teams are formed at the event. $35 per student",
+    "deadline": "2027-02-26",
+    "when": "School nominations close",
+    "what": "This year's simulation has you running a public hospital: managing budgets, staff and crises as a team.",
+    "fit": "Hospital operations under pressure is industrial engineering plus your health industry experience. Ask Tec's public policy or business school to nominate you.",
+    "link": "https://www.naspaa.org/innovative-teaching/student-simulation-competition"
+   },
+   {
+    "id": "cesim-elite-2027-north-america",
+    "name": "Cesim Elite 2027: North America qualifier",
+    "org": "Cesim",
+    "type": "Simulation competition",
+    "sectors": [
+     "Business",
+     "Operations",
+     "Finance"
+    ],
+    "format": "Online, Apr 5 to 11, 2027",
+    "team": "Teams of 3 to 5 university students, institutional email required; first team free",
+    "deadline": "2027-04-02",
+    "when": "Team registration closes",
+    "what": "Run a virtual company for a week: pricing, marketing and production decisions against other universities. The best teams go to the International Grand Final.",
+    "fit": "The Latin America round is already closed, so this is the way in. Confirm with Cesim that Mexican teams can enter the North America round. A light commitment that fits after classes restart.",
+    "link": "https://www.cesim.com/elite/2027/north-america",
+    "image": "https://www.cesim.com/hubfs/Elite%20-%20Essec%20winners-1-1.jpeg"
+   },
+   {
+    "id": "engin-conversation-partner",
+    "name": "ENGin conversation partner",
+    "org": "ENGin",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Social impact",
+     "Education"
+    ],
+    "format": "Online video calls",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Rolling: a 1-hour online training, then apply",
+    "what": "Practise English once a week with a Ukrainian student or adult over video chat. You need about 1 hour a week for at least 12 weeks, and no teaching experience.",
+    "fit": "Today's social pick: easy to fit around Pfizer and classes, and it shows cross-cultural communication, like your Berlin exchange.",
+    "link": "https://www.enginprogram.org/volunteer"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "picks": [
    {
