@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-18",
+  "picks": [
+   {
+    "id": "global-fintech-innovation-2026",
+    "name": "Global FinTech Innovation Challenge 2026",
+    "org": "Global Innovation League (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Fintech",
+     "Finance",
+     "Data"
+    ],
+    "format": "Online, free, Dec 20 to 27",
+    "team": "Solo or team, students 13+",
+    "deadline": "2026-12-27",
+    "when": "Submissions close",
+    "what": "A one-week virtual hackathon: build a fintech solution with data or software for a real money problem. Prizes are certificates and memberships, judged on creativity, execution, impact and clarity.",
+    "fit": "A short, beginner-friendly fintech build over the holidays. A cash-flow or inventory-financing forecaster for small pharmacies would use exactly what you do at Pfizer.",
+    "link": "https://global-fintech-2026.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/053/879/datas/large.png"
+   },
+   {
+    "id": "forgehacks-december-2026",
+    "name": "ForgeHacks December 2026",
+    "org": "ForgeHacks (student-run, on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Technology",
+     "Education",
+     "Social impact"
+    ],
+    "format": "Online, free, Dec 20 to 27",
+    "team": "Solo or team, students 13+ anywhere",
+    "deadline": "2026-12-27",
+    "when": "Submissions close (register by Dec 19)",
+    "what": "Build AI that solves a real problem in one week. Tracks: AI + Education, AI for Social Good, AI + Cybersecurity, Open Innovation. About $30,000 in prizes and sponsor perks for everyone.",
+    "fit": "Register today, it closes tomorrow. Your GEPP AI-agent experience fits the Open Innovation or Social Good track, and a week is doable with afternoons free.",
+    "link": "https://forgehacks-december-2026.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/080/048/datas/large.png"
+   },
+   {
+    "id": "kaggle-novartis-breast-cancer",
+    "name": "Novartis: Breast Cancer Progression Prediction",
+    "org": "Novartis on Kaggle",
+    "type": "Data competition",
+    "sectors": [
+     "Health",
+     "Data",
+     "AI"
+    ],
+    "format": "Online",
+    "team": "Solo or team",
+    "deadline": "2027-03-18",
+    "when": "Final submission",
+    "what": "Use the first 99 days of clinical records to rank which patients' breast cancer is likely to worsen sooner. $50,000 in prizes. Started Dec 17.",
+    "fit": "Pharma plus data, with a big-name host. Three months is enough to learn survival modeling, and a top-half finish next to your Pfizer internship tells a clear story.",
+    "link": "https://www.kaggle.com/competitions/novartis-breastcancer",
+    "image": "https://www.kaggle.com/open-graph/images/Competitions/176269"
+   },
+   {
+    "id": "twb-community",
+    "name": "Translators without Borders community",
+    "org": "CLEAR Global",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Social impact",
+     "Health",
+     "Education"
+    ],
+    "format": "Online, flexible hours",
+    "team": "Solo",
+    "deadline": null,
+    "when": "Ongoing, join anytime",
+    "what": "Translate and review health, crisis and financial-inclusion content for people who need it in their own language, with training and tools provided.",
+    "fit": "Your Spanish and English are the skill here. A few hours a week of humanitarian translation is a social line on the CV that also shows care with detail.",
+    "link": "https://translatorswithoutborders.org/meet-the-twb-community/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "picks": [
    {

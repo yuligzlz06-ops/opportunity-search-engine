@@ -743,5 +743,119 @@
   "fit": "Fun data storytelling: designing metrics is like building KPIs for a business.",
   "link": "https://www.kaggle.com/competitions/soccer-feature-design-hackathon",
   "added": "2026-12-17"
+ },
+ {
+  "id": "twelve-days-of-ai",
+  "name": "12 Days of AI",
+  "org": "Westwood AI Club (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Technology",
+   "Sustainability",
+   "Social impact"
+  ],
+  "format": "Online, free, Dec 25 to Jan 13",
+  "team": "Solo or team, students 13+",
+  "deadline": "2027-01-13",
+  "when": "Submissions close",
+  "what": "Holiday AI hackathon with tracks AI for Planet, AI for People and AI for Productivity. Non-cash prizes.",
+  "fit": "A relaxed holiday build; the Productivity track suits an ops or forecasting tool.",
+  "link": "https://12-days-of-ai.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/062/007/datas/large.png",
+  "added": "2026-12-18"
+ },
+ {
+  "id": "lyfehacks-2027",
+  "name": "LyfeHacks 2027",
+  "org": "Nerds Room Singapore (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Technology",
+   "Design"
+  ],
+  "format": "Online, Jan 8 to 10",
+  "team": "Teams of 2 to 5, students 16+",
+  "deadline": "2027-01-10",
+  "when": "Weekend hackathon",
+  "what": "Build a prototype that makes an everyday hassle easier. Non-cash prizes.",
+  "fit": "A weekend team project with classmates before the semester starts.",
+  "link": "https://lyfehacks.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/125/124/datas/large.png",
+  "added": "2026-12-18"
+ },
+ {
+  "id": "kaggle-petfinder-ai-fur-good",
+  "name": "PetFinder.my: AI Fur Good",
+  "org": "PetFinder.my on Kaggle",
+  "type": "Hackathon",
+  "sectors": [
+   "Social impact",
+   "Fintech",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "2027-02-28",
+  "when": "Submissions close",
+  "what": "Build AI fundraising tools for animal shelters and rescuers. $50,000 in prizes, judged on function, cost and user experience.",
+  "fit": "Fundraising is fintech for good; a social pick with real prize money.",
+  "link": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+  "image": "https://www.kaggle.com/open-graph/images/Competitions/179593",
+  "added": "2026-12-18"
+ },
+ {
+  "id": "kaggle-santa-2026",
+  "name": "Santa 2026: The Elf Calculator",
+  "org": "Kaggle",
+  "type": "Optimization competition",
+  "sectors": [
+   "Data",
+   "Operations"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "2027-01-28",
+  "when": "Final submission",
+  "what": "Write the shortest arithmetic programs that reach 1,000 target numbers. $50,000 in prizes.",
+  "fit": "A pure optimization puzzle, good practice for operations research.",
+  "link": "https://www.kaggle.com/competitions/santa-2026",
+  "image": "https://www.kaggle.com/open-graph/images/Competitions/177055",
+  "added": "2026-12-18"
+ },
+ {
+  "id": "kaggle-nfl-big-data-bowl-2027",
+  "name": "NFL Big Data Bowl 2027",
+  "org": "NFL on Kaggle",
+  "type": "Data competition",
+  "sectors": [
+   "Data",
+   "Sports"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "2027-01-07",
+  "when": "About 20 days left",
+  "what": "Link Combine sensor tracking to regular-season performance. $100,000 in prizes; well known to sports-analytics recruiters.",
+  "fit": "A famous analytics showcase if you want a data-storytelling portfolio piece.",
+  "link": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+  "added": "2026-12-18"
+ },
+ {
+  "id": "kaggle-baseball-feature-hackathon",
+  "name": "Baseball Feature Design Hackathon",
+  "org": "Kaggle",
+  "type": "Data hackathon",
+  "sectors": [
+   "Data",
+   "Sports"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": null,
+  "when": "About 3 months left",
+  "what": "Turn pitch-by-pitch Statcast data into new performance attributes. $10,000 in prizes.",
+  "fit": "Feature design is the same skill as building good forecast drivers.",
+  "link": "https://www.kaggle.com/competitions/baseball-feature-design-hackathon",
+  "added": "2026-12-18"
  }
 ]
