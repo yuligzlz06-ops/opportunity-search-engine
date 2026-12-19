@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-19",
+  "picks": [
+   {
+    "id": "machine-age-2027",
+    "name": "MACHINE AGE: 90-Day Global AI Challenge",
+    "org": "Paramam (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Technology",
+     "AI",
+     "Data"
+    ],
+    "format": "Online, free, Jan 1 to Mar 31, 2027",
+    "team": "Solo or teams up to 5, legal age",
+    "deadline": "2027-03-31",
+    "when": "Final submissions",
+    "what": "A 90-day AI build in five stages (Ignition, Prototype, Evolution, Deployment, Finals), with no set tracks. $10,000 in prizes; judged on execution, innovation, impact and scalability.",
+    "fit": "Long enough to build something real: an AI agent for sell-in forecasting or inventory alerts, like your GEPP project, and the staged format keeps you on track once classes restart.",
+    "link": "https://machineage.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/522/datas/large.png"
+   },
+   {
+    "id": "cosmo-hacks-2026",
+    "name": "Cosmo Hacks 2026",
+    "org": "Cosmo Hacks (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Education",
+     "Technology",
+     "Social impact"
+    ],
+    "format": "Online, free, Dec 19 to Jan 18",
+    "team": "Solo or teams up to 4, students 13+",
+    "deadline": "2027-01-18",
+    "when": "Submissions close",
+    "what": "A month-long student hackathon on tech for student or community life, with workshops, mentors and many sponsor perks plus a small cash pool.",
+    "fit": "Starts today and runs through your break. A tool that helps Tec students find projects or teammates is a quick, relatable build you can show classmates.",
+    "link": "https://cosmohacks.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/321/162/datas/large.png"
+   },
+   {
+    "id": "taproot-plus",
+    "name": "Taproot Plus pro bono projects",
+    "org": "Taproot Foundation",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Consulting",
+     "Social impact",
+     "Data"
+    ],
+    "format": "Online, project-based",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Ongoing, apply to projects anytime",
+    "what": "Skills-based volunteering: nonprofits post short projects (data analysis, operations, strategy, marketing) and you apply to the ones that match your skills.",
+    "fit": "Real consulting work for a real client. An operations or data project for a nonprofit is a CV line that reads like a consulting internship.",
+    "link": "https://taprootfoundation.org/volunteers"
+   },
+   {
+    "id": "sunnyhacks-jan-2027",
+    "name": "SunnyHacks January 2027",
+    "org": "SunnyHacks (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Health",
+     "Fintech",
+     "Education"
+    ],
+    "format": "Online, free, Jan 25 to 31, 2027",
+    "team": "Solo or teams up to 4, students 13+",
+    "deadline": "2027-02-01",
+    "when": "Submissions close",
+    "what": "Build something that helps people keep New Year resolutions: learning, health, saving money. Prizes include Best AI Agent and Best Health & Habits Hack.",
+    "fit": "One week right before classes. A savings or medication-adherence habit app fits your fintech and health interests.",
+    "link": "https://sunnyhacks-jan-2027.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/997/404/datas/large.png"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "picks": [
    {

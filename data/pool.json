@@ -209,25 +209,6 @@
   "added": "2026-12-13"
  },
  {
-  "id": "cisco-youth-leadership-2027",
-  "name": "Global Citizen Prize: Cisco Youth Leadership Award",
-  "org": "Global Citizen and Cisco",
-  "type": "Award",
-  "sectors": [
-   "Social impact",
-   "Technology"
-  ],
-  "format": "Online application",
-  "team": "Individual, aged 18 to 35, who leads or works for an initiative",
-  "deadline": "2026-12-18",
-  "when": "Applications close (5 PM ET)",
-  "what": "Three young leaders using technology to help end extreme poverty each win $250,000.",
-  "fit": "Only worth it if you already lead a social project; otherwise save it as a goal for a future initiative.",
-  "link": "https://www.globalcitizen.org/en/prize/youth-leadership/",
-  "image": "https://img.globalcitizen.org/KEZJSMRD3WWh9umvzktix-hvyvocsfzRgQ7tB6kU/1500x670%2Ffilters%3Aquality%2885%29%2Fhttps%3A%2F%2Fmedia.globalcitizen.org%2Fec%2F23%2Fec2361b5-8acd-4e7e-9ea1-029706ecb667%2Fcyla-preview.jpg",
-  "added": "2026-12-13"
- },
- {
   "id": "inchainge-gsc",
   "name": "Global Student Challenge (The Fresh Connection)",
   "org": "Inchainge",
@@ -857,5 +838,115 @@
   "fit": "Feature design is the same skill as building good forecast drivers.",
   "link": "https://www.kaggle.com/competitions/baseball-feature-design-hackathon",
   "added": "2026-12-18"
+ },
+ {
+  "id": "hacktitan-2027",
+  "name": "HackTitan (IWU)",
+  "org": "Indiana Wesleyan University, State Farm sponsor",
+  "type": "Hackathon",
+  "sectors": [
+   "Technology",
+   "Finance"
+  ],
+  "format": "Online, Feb 2 to 4, 2027",
+  "team": "Students of legal age",
+  "deadline": "2027-02-04",
+  "when": "Weekend hackathon",
+  "what": "Beginner-friendly online hackathon with $10,000 in prizes, half sponsored by State Farm.",
+  "fit": "Insurance-sponsored prizes; a short build right as the semester starts.",
+  "link": "https://hacktitan.devpost.com/",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "build-beyond-2027",
+  "name": "Build Beyond Hackathon",
+  "org": "OSC (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Technology",
+   "Social impact"
+  ],
+  "format": "Online, Mar 1 to 15, 2027",
+  "team": "Teams, students of legal age",
+  "deadline": "2027-03-15",
+  "when": "Submissions close",
+  "what": "Two weeks to turn a problem you care about into a real product. $5,000 in cash prizes.",
+  "fit": "A spring option once classes are on; good for a team of classmates.",
+  "link": "https://build-beyond.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/500/480/datas/large.png",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "drivendata-pump-it-up",
+  "name": "Pump it Up: Data Mining the Water Table",
+  "org": "DrivenData",
+  "type": "Practice data competition",
+  "sectors": [
+   "Data",
+   "Sustainability",
+   "Social impact"
+  ],
+  "format": "Online, ongoing",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About a year left",
+  "what": "Predict which water pumps in Tanzania are faulty to improve access to clean water.",
+  "fit": "Maintenance prediction is classic industrial engineering, applied to a social cause.",
+  "link": "https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "drivendata-richters-predictor",
+  "name": "Richter's Predictor: Earthquake Damage",
+  "org": "DrivenData",
+  "type": "Practice data competition",
+  "sectors": [
+   "Data",
+   "Social impact"
+  ],
+  "format": "Online, ongoing",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About a year left",
+  "what": "Predict building damage from the 2015 Nepal earthquake from location and construction data.",
+  "fit": "Very relevant in Mexico City; a good portfolio notebook on risk modeling.",
+  "link": "https://www.drivendata.org/competitions/57/nepal-earthquake/",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "drivendata-conser-vision",
+  "name": "Conser-vision: Wildlife Image Classification",
+  "org": "DrivenData",
+  "type": "Practice data competition",
+  "sectors": [
+   "Sustainability",
+   "AI"
+  ],
+  "format": "Online, ongoing",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About a year left",
+  "what": "Classify camera-trap wildlife photos used in conservation research.",
+  "fit": "An easy first step into computer vision with a sustainability angle.",
+  "link": "https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation/",
+  "added": "2026-12-19"
+ },
+ {
+  "id": "kaggle-llm-classification-finetuning",
+  "name": "LLM Classification Finetuning",
+  "org": "Kaggle",
+  "type": "Practice data competition",
+  "sectors": [
+   "AI",
+   "Data"
+  ],
+  "format": "Online, ongoing",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "Ongoing",
+  "what": "Fine-tune an LLM to predict which chatbot answer people prefer.",
+  "fit": "Hands-on LLM practice that supports any AI-agent project.",
+  "link": "https://www.kaggle.com/competitions/llm-classification-finetuning",
+  "added": "2026-12-19"
  }
 ]
