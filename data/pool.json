@@ -948,5 +948,114 @@
   "fit": "Hands-on LLM practice that supports any AI-agent project.",
   "link": "https://www.kaggle.com/competitions/llm-classification-finetuning",
   "added": "2026-12-19"
+ },
+ {
+  "id": "aqx-sports-data-bowl-5",
+  "name": "AQX Sports Analytics Data Bowl 5.0",
+  "org": "AQX (on Devpost)",
+  "type": "Data competition",
+  "sectors": [
+   "Data",
+   "Sports"
+  ],
+  "format": "Online, free, Dec 20 to Jan 5",
+  "team": "Students of legal age",
+  "deadline": "2027-01-05",
+  "when": "Submissions close",
+  "what": "Build a sports analytics project on any professional sport with a working prototype and code.",
+  "fit": "A quick, fun data-storytelling piece for your portfolio.",
+  "link": "https://aqxanalyticsfive.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/234/042/datas/large.png",
+  "added": "2026-12-20"
+ },
+ {
+  "id": "computational-science-challenge-2026",
+  "name": "Computational Science Challenge",
+  "org": "Global Innovation League (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Data",
+   "Technology"
+  ],
+  "format": "Online, free, Dec 10 to 26",
+  "team": "Students of legal age",
+  "deadline": "2026-12-26",
+  "when": "Submissions close",
+  "what": "Solve a real problem with code and math: simulation, applied mathematics, scientific AI. Non-cash awards.",
+  "fit": "A simulation or optimization model from class could be entered almost as is.",
+  "link": "https://computational-science.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/155/046/datas/large.png",
+  "added": "2026-12-20"
+ },
+ {
+  "id": "kaggle-ptcg-ai-battle",
+  "name": "Pokémon TCG AI Battle Challenge (Playground)",
+  "org": "The Pokémon Company on Kaggle",
+  "type": "AI agent competition",
+  "sectors": [
+   "AI",
+   "Technology"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About 3 weeks left (Kaggle listing)",
+  "what": "Build an AI agent that plays the Pokémon Trading Card Game.",
+  "fit": "A playful way to practice agent design.",
+  "link": "https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground",
+  "added": "2026-12-20"
+ },
+ {
+  "id": "kaggle-ofc-2027-fibre-optic",
+  "name": "OFC 2027 ML Challenge: Fibre-Optic Vehicle Detection",
+  "org": "OFC on Kaggle",
+  "type": "Data competition",
+  "sectors": [
+   "Data",
+   "Technology"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About a month left (Kaggle listing)",
+  "what": "Detect road vehicles from fibre-optic sensor signals.",
+  "fit": "Sensor data and traffic: a logistics and smart-city angle.",
+  "link": "https://www.kaggle.com/competitions/ofc-2027-ml-challenge-fibre-optic-vehicle-detection",
+  "added": "2026-12-20"
+ },
+ {
+  "id": "kaggle-dal-tabular-turing",
+  "name": "Dal Tabular Turing Test",
+  "org": "Kaggle",
+  "type": "Data competition",
+  "sectors": [
+   "Data",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "See Kaggle page",
+  "what": "Tell real tabular data from synthetic data. $2,500 in prizes.",
+  "fit": "Useful for anyone who works with business data and synthetic forecasts.",
+  "link": "https://www.kaggle.com/competitions/dal-tabular-turing",
+  "added": "2026-12-20"
+ },
+ {
+  "id": "idealist-remote-volunteering",
+  "name": "Idealist remote volunteer listings",
+  "org": "Idealist",
+  "type": "Remote volunteering",
+  "sectors": [
+   "Social impact"
+  ],
+  "format": "Online",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Ongoing",
+  "what": "Over 21,000 remote volunteer roles from nonprofits; filter by skill (data, operations, translation).",
+  "fit": "A big pool to find a Spanish-English or data role with a cause you like.",
+  "link": "https://www.idealist.org/remote-volunteer-opportunities",
+  "added": "2026-12-20"
  }
 ]

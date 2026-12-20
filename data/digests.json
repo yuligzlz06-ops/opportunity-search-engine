@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-20",
+  "picks": [
+   {
+    "id": "nebius-ai-builder-hackathon",
+    "name": "Nebius AI Builder Hackathon",
+    "org": "Nebius (on Devpost), with NVIDIA",
+    "type": "Hackathon",
+    "sectors": [
+     "Technology",
+     "AI"
+    ],
+    "format": "Online, Dec 18 to Mar 11, 2027",
+    "team": "Solo or team; only listed countries are eligible",
+    "deadline": "2027-03-11",
+    "when": "Submissions close",
+    "what": "Build an AI app or agent on Nebius AI Cloud or Token Factory. Over $50,000 in prizes ($20,000 grand prize) and free credits for entrants.",
+    "fit": "Three months and a big prize for an AI agent, the thing you already did for GEPP. First check that Mexico is on the eligible-country list in the official rules.",
+    "link": "https://nebiusaibuilderhackathon.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/215/045/datas/large.png"
+   },
+   {
+    "id": "smart-infrastructure-challenge-2027",
+    "name": "Smart Infrastructure & Urban Innovation Challenge",
+    "org": "Global Innovation League (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Sustainability",
+     "Technology",
+     "Operations"
+    ],
+    "format": "Online, free, Dec 10 to 26",
+    "team": "Solo or team, students of legal age",
+    "deadline": "2026-12-26",
+    "when": "Submissions close",
+    "what": "Solutions for cities: smart cities, sustainable transport, water management, AI in infrastructure, renewable energy. Non-cash awards, judged on feasibility and sustainability.",
+    "fit": "Industrial engineering for cities. A short CDMX traffic or water-distribution proposal fits in one week, and low/no-code entries are welcome.",
+    "link": "https://smart-infrastructure.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/156/031/datas/large.png"
+   },
+   {
+    "id": "constructed-2026",
+    "name": "ConstructEd 2026",
+    "org": "LeapOn (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Education",
+     "AI"
+    ],
+    "format": "Online, free, Dec 8 to 29",
+    "team": "Solo or team, students 13+",
+    "deadline": "2026-12-29",
+    "when": "Submissions close",
+    "what": "Build technology that helps people learn: an app, a project proposal, a curriculum or an AI workflow. $500 for the top three.",
+    "fit": "The proposal track lets you enter without heavy coding, e.g. a plan for teaching forecasting to first-year engineers with an AI tutor.",
+    "link": "https://constructed-2026.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/116/897/datas/large.png"
+   },
+   {
+    "id": "statistics-without-borders",
+    "name": "Statistics Without Borders volunteer",
+    "org": "American Statistical Association",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Data",
+     "Social impact",
+     "Health"
+    ],
+    "format": "Online, project-based",
+    "team": "Join project teams",
+    "deadline": "",
+    "when": "Ongoing, join anytime",
+    "what": "Pro bono statistics and data science for nonprofits and humanitarian groups (past clients include UNICEF). Volunteers don't have to be statisticians.",
+    "fit": "Your forecasting and data skills, used for a social cause, on a team with professional statisticians you can learn from.",
+    "link": "https://www.statisticswithoutborders.org/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "picks": [
    {
