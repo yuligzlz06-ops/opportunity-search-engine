@@ -1,5 +1,66 @@
 [
  {
+  "date": "2026-12-21",
+  "picks": [
+   {
+    "id": "gnec-hackathon-2027-winter",
+    "name": "GNEC Hackathon 2027 Winter",
+    "org": "Global NGO Executive Committee (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Sustainability",
+     "Social impact"
+    ],
+    "format": "Online, free, Jan 26 to Mar 26, 2027",
+    "team": "Solo or team, students 13+",
+    "deadline": "2027-03-26",
+    "when": "Submissions close",
+    "what": "Build a project for UN Sustainable Development Goal 13 (Climate Action). Winners get internships with GNEC and the World Assembly of Youth, NGO mentorship and cash prizes. Submit a 2 to 5 minute video and a work file.",
+    "fit": "The prize is an internship with a UN-affiliated NGO. A supply-chain emissions tracker or a CDMX climate-risk dashboard fits your skills, and two months is relaxed alongside classes.",
+    "link": "https://gnec-hackathon-2027-winter.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/700/868/datas/large.png"
+   },
+   {
+    "id": "women-in-data-2026",
+    "name": "Women in Data 2026",
+    "org": "Women in Data (on Devpost)",
+    "type": "Hackathon",
+    "sectors": [
+     "Data",
+     "Health",
+     "Fintech"
+    ],
+    "format": "Online, free, Jan 20 to 23, 2027",
+    "team": "College students of legal age",
+    "deadline": "2027-01-23",
+    "when": "Submissions close",
+    "what": "Build AI systems that help people make real decisions, not just models. Tracks: Healthcare, Economic Empowerment, Data Product and Responsible AI. Cash prizes plus mentorship to keep building after.",
+    "fit": "Decision-focused data work is what you do at Pfizer. The Healthcare or Economic Empowerment track suits a forecasting tool, and it's a four-day sprint before classes start.",
+    "link": "https://women-in-data-2026.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/019/765/datas/large.jpg"
+   },
+   {
+    "id": "nus-fintech-summit-2027",
+    "name": "NUS FinTech Summit 2027 Hackathon",
+    "org": "NUS Fintech Society, with Ripple and Tiger Brokers",
+    "type": "Hackathon",
+    "sectors": [
+     "Fintech",
+     "Finance",
+     "AI"
+    ],
+    "format": "Online, free, Jan 8 to 12, 2027",
+    "team": "Teams of 2 to 3 students of legal age",
+    "deadline": "2027-01-12",
+    "when": "Submissions close",
+    "what": "Build AI or blockchain solutions for finance in two sponsor tracks (Ripple, Tiger Brokers). Problem statements are released on day one; $2,000 for each track's winner.",
+    "fit": "Real fintech companies set the problems, and it's judged on business potential, which suits your commercial side. Bring one technical classmate.",
+    "link": "https://nus-fintech-summit-2027.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/187/132/datas/large.png"
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "picks": [
    {

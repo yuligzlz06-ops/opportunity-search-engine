@@ -1057,5 +1057,111 @@
   "fit": "A big pool to find a Spanish-English or data role with a cause you like.",
   "link": "https://www.idealist.org/remote-volunteer-opportunities",
   "added": "2026-12-20"
+ },
+ {
+  "id": "drivendata-snomed-ct-linking",
+  "name": "SNOMED CT Entity Linking Benchmark",
+  "org": "DrivenData",
+  "type": "Benchmark",
+  "sectors": [
+   "Health",
+   "AI"
+  ],
+  "format": "Online, ongoing",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "Ongoing benchmark",
+  "what": "Link phrases in medical notes to the SNOMED clinical vocabulary.",
+  "fit": "Health NLP practice, close to pharma data work.",
+  "link": "https://www.drivendata.org/competitions/",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "kaggle-house-prices",
+  "name": "House Prices: Advanced Regression",
+  "org": "Kaggle",
+  "type": "Practice data competition",
+  "sectors": [
+   "Data",
+   "Real estate"
+  ],
+  "format": "Online, ongoing",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "Ongoing",
+  "what": "Predict home sale prices; the standard way to learn feature engineering and gradient boosting.",
+  "fit": "A clean forecasting warm-up before a bigger competition.",
+  "link": "https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "kaggle-spaceship-titanic",
+  "name": "Spaceship Titanic",
+  "org": "Kaggle",
+  "type": "Practice data competition",
+  "sectors": [
+   "Data"
+  ],
+  "format": "Online, ongoing",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "Ongoing",
+  "what": "Beginner classification competition with a friendly community.",
+  "fit": "Fast first Kaggle submission to set up your profile.",
+  "link": "https://www.kaggle.com/competitions/spaceship-titanic",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "kaggle-flagos-season-2",
+  "name": "FlagOS Open Computing Global Challenge (Season 2)",
+  "org": "FlagOS on Kaggle",
+  "type": "Systems competition",
+  "sectors": [
+   "Technology",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "Closes around the end of December (Kaggle listing)",
+  "what": "Optimize AI inference across chips. About $15,000 in prizes.",
+  "fit": "Only if you want a deep technical challenge.",
+  "link": "https://www.kaggle.com/competitions/flag-os-open-computing-global-challenge-season-2",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "kaggle-siclink-bci",
+  "name": "SiClink Mouse Visual Reconstruction BCI",
+  "org": "Kaggle",
+  "type": "Data competition",
+  "sectors": [
+   "Health",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About a month left (Kaggle listing)",
+  "what": "Reconstruct images mice saw from brain-cell activity. $10,000 in prizes.",
+  "fit": "A future-facing neurotech topic if you're curious about health AI.",
+  "link": "https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "kaggle-titanic",
+  "name": "Titanic: Machine Learning from Disaster",
+  "org": "Kaggle",
+  "type": "Practice data competition",
+  "sectors": [
+   "Data"
+  ],
+  "format": "Online, ongoing",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Ongoing",
+  "what": "The classic first Kaggle competition.",
+  "fit": "An hour-long intro to Kaggle's workflow.",
+  "link": "https://www.kaggle.com/competitions/titanic",
+  "added": "2026-12-21"
  }
 ]
