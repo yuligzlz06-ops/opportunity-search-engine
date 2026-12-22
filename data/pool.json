@@ -1163,5 +1163,97 @@
   "fit": "An hour-long intro to Kaggle's workflow.",
   "link": "https://www.kaggle.com/competitions/titanic",
   "added": "2026-12-21"
+ },
+ {
+  "id": "neuroquest-2026",
+  "name": "NeuroQuest: Exploring the Science of the Mind",
+  "org": "Global Innovation League (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Health",
+   "AI"
+  ],
+  "format": "Online, free",
+  "team": "Students 13+",
+  "deadline": "2026-12-26",
+  "when": "Submissions close",
+  "what": "Neuroscience projects through code, models or research. Non-cash prizes.",
+  "fit": "A short holiday health-science project.",
+  "link": "https://neuro-quest.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/307/datas/large.png",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "genomex-2026",
+  "name": "GenomeX: Decoding the Blueprint of Life",
+  "org": "Global Innovation League (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Health",
+   "Education"
+  ],
+  "format": "Online, free",
+  "team": "Students 13+",
+  "deadline": "2026-12-26",
+  "when": "Submissions close",
+  "what": "Genetics and genomics projects: proposals, simulations, educational apps. Non-cash prizes.",
+  "fit": "Light entry on a pharma-adjacent topic.",
+  "link": "https://genomex.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/345/datas/large.png",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "biodiscovery-2026",
+  "name": "BioDiscovery: Exploring the Science of Life",
+  "org": "Global Innovation League (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Health",
+   "Education"
+  ],
+  "format": "Online, free",
+  "team": "Students",
+  "deadline": "2026-12-26",
+  "when": "Submissions close",
+  "what": "Biology-themed projects with non-cash awards.",
+  "fit": "Same organizer as GenomeX; pick one.",
+  "link": "https://biodiscovery.devpost.com/",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "kaggle-google-quantum-circuits",
+  "name": "Google Quantum AI: Verifiable Quantum Circuit Compilation",
+  "org": "Google on Kaggle",
+  "type": "Optimization competition",
+  "sectors": [
+   "Technology",
+   "Future tech"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "See Kaggle page",
+  "what": "Reduce the resources quantum circuits need. $150,000 in prizes.",
+  "fit": "A future-facing optimization problem with a big name.",
+  "link": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+  "added": "2026-12-22"
+ },
+ {
+  "id": "kaggle-squares-in-squares",
+  "name": "Squares in Squares",
+  "org": "Kaggle",
+  "type": "Optimization competition",
+  "sectors": [
+   "Operations",
+   "Data"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "See Kaggle page",
+  "what": "Pack N unit squares into the smallest possible square. $50,000 in prizes.",
+  "fit": "A pure packing problem, the kind industrial engineers solve in warehouses.",
+  "link": "https://www.kaggle.com/competitions/squares-in-squares",
+  "added": "2026-12-22"
  }
 ]
