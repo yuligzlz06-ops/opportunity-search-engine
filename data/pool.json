@@ -77,24 +77,6 @@
   "link": "https://app.unv.org/"
  },
  {
-  "id": "codegeist-2026",
-  "name": "Codegeist 2026",
-  "org": "Atlassian (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "Technology",
-   "AI"
-  ],
-  "format": "Online",
-  "team": "Solo or team, 18+ (Mexico eligible)",
-  "deadline": "2026-12-22",
-  "when": "Submissions close",
-  "what": "Build an app on Atlassian's Forge platform for Jira, Confluence or Rovo. $120,000 in cash across 33 prizes.",
-  "fit": "A short sprint while you're off school: a Jira app for ops or project tracking fits your industrial engineering side.",
-  "link": "https://codegeist2026.devpost.com/",
-  "added": "2026-12-12"
- },
- {
   "id": "code-for-humanity",
   "name": "Code for Humanity",
   "org": "Devpost community hackathon",
@@ -1255,5 +1237,78 @@
   "fit": "A pure packing problem, the kind industrial engineers solve in warehouses.",
   "link": "https://www.kaggle.com/competitions/squares-in-squares",
   "added": "2026-12-22"
+ },
+ {
+  "id": "gil-future-materials",
+  "name": "Future Materials",
+  "org": "Global Innovation League (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Sustainability",
+   "Design"
+  ],
+  "format": "Online, free, Dec 10 to 26",
+  "team": "See eligibility on page",
+  "deadline": "2026-12-26",
+  "when": "Submissions close",
+  "what": "Projects on new and sustainable materials. Non-cash awards.",
+  "fit": "A quick sustainability entry.",
+  "link": "https://future-materials.devpost.com/",
+  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/155/923/datas/large.png",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "cracklehacks-2026",
+  "name": "CrackleHacks",
+  "org": "Hyperlattice (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "Education",
+   "Technology"
+  ],
+  "format": "Online, Dec 20 to 30",
+  "team": "See eligibility on page",
+  "deadline": "2026-12-30",
+  "when": "Submissions close",
+  "what": "Education, gaming and web projects; $335 in prizes.",
+  "fit": "Small holiday hackathon if you want a quick build.",
+  "link": "https://cracklehacks.devpost.com/",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "frontier26",
+  "name": "FRONTIER//26",
+  "org": "LoveHack (on Devpost)",
+  "type": "Hackathon",
+  "sectors": [
+   "AI",
+   "Technology"
+  ],
+  "format": "Online, Dec 4 to 24",
+  "team": "See eligibility on page",
+  "deadline": "2026-12-24",
+  "when": "Closes tomorrow",
+  "what": "Beginner-friendly AI and low-code hackathon; non-cash prizes.",
+  "fit": "Only if you already have a small AI project to submit.",
+  "link": "https://frontier26.devpost.com/",
+  "added": "2026-12-23"
+ },
+ {
+  "id": "civ-advent-mini-ctf",
+  "name": "CiV Advent Mini-CTF Week",
+  "org": "CiV (on Devpost)",
+  "type": "Capture the flag",
+  "sectors": [
+   "Technology",
+   "Cybersecurity"
+  ],
+  "format": "Online, Dec 20 to 26",
+  "team": "See eligibility on page",
+  "deadline": "2026-12-26",
+  "when": "Ends Dec 26",
+  "what": "Beginner cybersecurity puzzles over the holidays.",
+  "fit": "A fun intro to security thinking.",
+  "link": "https://civ-advent-mini-ctf-week.devpost.com/",
+  "added": "2026-12-23"
  }
 ]

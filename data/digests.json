@@ -1,5 +1,63 @@
 [
  {
+  "date": "2026-12-23",
+  "picks": [
+   {
+    "id": "gil-math-modeling-2026",
+    "name": "Global Mathematical Modeling & Innovation Challenge",
+    "org": "Global Innovation League (on Devpost)",
+    "type": "Modeling competition",
+    "sectors": [
+     "Data",
+     "Operations",
+     "Consulting"
+    ],
+    "format": "Online, free, Dec 20 to 27",
+    "team": "Solo or team, students 13+",
+    "deadline": "2026-12-27",
+    "when": "Submissions close",
+    "what": "Build a mathematical model that supports a real decision, test its assumptions and show what the evidence recommends. Tracks: Prediction & Uncertainty, Optimization & Decision Science, Simulation. A spreadsheet with formulas counts; code and video are optional.",
+    "fit": "This is industrial engineering itself. Model an inventory reorder policy or a sell-in forecast with uncertainty in Excel and you can be done in a few evenings.",
+    "link": "https://gil-math-modeling.devpost.com/"
+   },
+   {
+    "id": "climate-cardinals",
+    "name": "Climate Cardinals volunteer",
+    "org": "Climate Cardinals",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Sustainability",
+     "Social impact"
+    ],
+    "format": "Online, flexible",
+    "team": "Solo or via a local chapter",
+    "deadline": "",
+    "when": "Ongoing, join a program anytime",
+    "what": "A youth climate network (21,000+ volunteers, 145 countries) that translates climate information into the languages people speak, including work for UNICEF. They also run a fellowship and local chapters.",
+    "fit": "Your Spanish and English put to work for climate action. You could also start or join a CDMX chapter, which is a leadership line on your CV.",
+    "link": "https://www.climatecardinals.org/"
+   },
+   {
+    "id": "ecwoc-2026",
+    "name": "Elite Coders Winter of Code",
+    "org": "Elite Coders (on Devpost)",
+    "type": "Open-source program",
+    "sectors": [
+     "Technology",
+     "Data"
+    ],
+    "format": "Online, free, until Dec 31",
+    "team": "Students of legal age; contributor or project admin",
+    "deadline": "2026-12-31",
+    "when": "Submissions close",
+    "what": "A global open-source event: contribute to existing projects or submit your own for others to help with. Swag for the top 20 contributors and a free domain for everyone.",
+    "fit": "A low-pressure first open-source contribution before Google Summer of Code. You could also post your forecasting or digest tool as a project.",
+    "link": "https://ecwoc.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/031/238/datas/large.png"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "picks": [
    {
