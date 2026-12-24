@@ -1310,5 +1310,59 @@
   "fit": "A fun intro to security thinking.",
   "link": "https://civ-advent-mini-ctf-week.devpost.com/",
   "added": "2026-12-23"
+ },
+ {
+  "id": "zindi-telcoretrieve",
+  "name": "TelcoRetrieve Challenge",
+  "org": "ITU on Zindi",
+  "type": "AI competition",
+  "sectors": [
+   "Technology",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Solo or team",
+  "deadline": "",
+  "when": "About 2 weeks left (Zindi page)",
+  "what": "Improve a RAG system that answers questions from telecom standards. €25,000 in prizes.",
+  "fit": "Hands-on LLM retrieval practice.",
+  "link": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "zindi-farmedge-tinyml",
+  "name": "FarmEdge TinyML Challenge",
+  "org": "ITU on Zindi",
+  "type": "Hardware AI challenge",
+  "sectors": [
+   "Sustainability",
+   "Technology"
+  ],
+  "format": "Online, ESP32 firmware",
+  "team": "Check eligibility on page",
+  "deadline": "",
+  "when": "About 2 months left",
+  "what": "Offline AI on a $10 device to track crop growth and predict yields for smallholder farmers.",
+  "fit": "Only if you like hardware; strong social angle.",
+  "link": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+  "added": "2026-12-24"
+ },
+ {
+  "id": "zindi-ai-agents-ran",
+  "name": "AI Agents for RAN Challenge",
+  "org": "ITU on Zindi",
+  "type": "AI competition",
+  "sectors": [
+   "Technology",
+   "AI"
+  ],
+  "format": "Online",
+  "team": "Check eligibility on page",
+  "deadline": "",
+  "when": "About a month left",
+  "what": "Build AI agents for radio access networks. €30,000 in prizes.",
+  "fit": "Advanced agent work in telecom.",
+  "link": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
+  "added": "2026-12-24"
  }
 ]
