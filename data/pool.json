@@ -1276,24 +1276,6 @@
   "added": "2026-12-23"
  },
  {
-  "id": "frontier26",
-  "name": "FRONTIER//26",
-  "org": "LoveHack (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "AI",
-   "Technology"
-  ],
-  "format": "Online, Dec 4 to 24",
-  "team": "See eligibility on page",
-  "deadline": "2026-12-24",
-  "when": "Closes tomorrow",
-  "what": "Beginner-friendly AI and low-code hackathon; non-cash prizes.",
-  "fit": "Only if you already have a small AI project to submit.",
-  "link": "https://frontier26.devpost.com/",
-  "added": "2026-12-23"
- },
- {
   "id": "civ-advent-mini-ctf",
   "name": "CiV Advent Mini-CTF Week",
   "org": "CiV (on Devpost)",

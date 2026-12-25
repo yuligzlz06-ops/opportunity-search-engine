@@ -1,5 +1,66 @@
 [
  {
+  "date": "2026-12-25",
+  "picks": [
+   {
+    "id": "ai-social-science-prediction-league",
+    "name": "AI & Social Science Prediction League",
+    "org": "Agency Fund on DrivenData",
+    "type": "Forecasting competition",
+    "sectors": [
+     "Social impact",
+     "Data",
+     "Consulting"
+    ],
+    "format": "Online, rounds from Jan 2027 into early 2028",
+    "team": "Solo or team; check the eligibility rules on the page",
+    "deadline": "",
+    "when": "Registration open now; first submissions open in January",
+    "what": "Predict the results of 300+ upcoming randomized trials in development and social policy (cash transfers, education, health programs) before they are published. Use any model, or an open, reproducible one. $500,000 in prizes across rounds, plus research opportunities.",
+    "fit": "Real policy questions answered with data, the kind of judgment consultants and impact investors are paid for. Rounds are short, so it fits around Pfizer hours.",
+    "link": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+    "image": "https://drivendata-prod-public.s3.amazonaws.com/comp_images/agency-fund-tile-centered.png"
+   },
+   {
+    "id": "learn-ar-with-specs-r3",
+    "name": "Learn AR with SPECS (Round 3)",
+    "org": "Devpost",
+    "type": "Online hackathon",
+    "sectors": [
+     "Technology",
+     "AI",
+     "Design"
+    ],
+    "format": "Online, Dec 22 to Jan 25",
+    "team": "Solo or team; 18+, open internationally",
+    "deadline": "2027-01-25",
+    "when": "Submission deadline",
+    "what": "Design an augmented-reality app for smart glasses and let an AI coding agent build it in Lens Studio. No glasses or AR experience needed. Submit a demo video and a planning document. $2,500 in cash prizes and live feedback sessions.",
+    "fit": "The design and planning count more than coding, so it's a beginner-friendly way to try AR and AI-agent building, both future-facing skills.",
+    "link": "https://learn-specs.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/224/625/datas/large.png"
+   },
+   {
+    "id": "zooniverse",
+    "name": "Zooniverse citizen science",
+    "org": "Zooniverse",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Social impact",
+     "Health",
+     "Research"
+    ],
+    "format": "Online or mobile app, any time",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Ongoing",
+    "what": "Help real researchers by classifying images and transcribing records, from monkey health to historical weather logs. Projects are student-friendly and some are medical.",
+    "fit": "Easy to do in short sessions after work. Pick a health or climate project to match your interests.",
+    "link": "https://www.zooniverse.org/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "picks": [
    {
