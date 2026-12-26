@@ -1346,5 +1346,57 @@
   "fit": "Advanced agent work in telecom.",
   "link": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
   "added": "2026-12-24"
+ },
+ {
+  "id": "forage-bcg-intro-consulting",
+  "name": "BCG Introduction to Strategy Consulting",
+  "org": "BCG on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Consulting"
+  ],
+  "format": "Online, 1 to 2 hours",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Generate ideas to grow sales at a fictional luxury clothing brand.",
+  "fit": "A 1-hour warm-up for the full BCG simulation.",
+  "link": "https://www.theforage.com/simulations/bcg/intro-strategy-consulting-ubsq",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "forage-goldman-operations",
+  "name": "Goldman Sachs Operations simulation",
+  "org": "Goldman Sachs on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Finance",
+   "Operations"
+  ],
+  "format": "Online, 1 to 2 hours",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Operations tasks at an investment bank.",
+  "fit": "Operations is close to industrial engineering.",
+  "link": "https://www.theforage.com/simulations/goldman-sachs/operations-9vyc",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "forage-vista-private-equity",
+  "name": "Demystifying Private Equity",
+  "org": "Vista Equity Partners on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Finance"
+  ],
+  "format": "Online, 2 to 3 hours",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Introductory private-equity tasks with model answers.",
+  "fit": "Finance breadth.",
+  "link": "https://www.theforage.com/simulations/vista-equity-partners/demystifying-private-equity-xzrs",
+  "added": "2026-12-26"
  }
 ]

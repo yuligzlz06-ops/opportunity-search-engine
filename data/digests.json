@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-26",
+  "picks": [
+   {
+    "id": "omdena-ai-projects",
+    "name": "Omdena collaborative AI projects",
+    "org": "Omdena",
+    "type": "Remote social-impact project",
+    "sectors": [
+     "Social impact",
+     "AI",
+     "Sustainability",
+     "Health"
+    ],
+    "format": "Online, global teams over several weeks",
+    "team": "Team (you join a project team); apply per project",
+    "deadline": "",
+    "when": "Rolling, apply to an open project",
+    "what": "Join volunteer teams building real AI tools for NGOs and communities: crop-yield prediction, mental-health chatbots, refugee education tutors. Local chapters include Lima and Colombia, so there is Latin American work.",
+    "fit": "Teamwork on a real client problem with a GitHub portfolio at the end. Strong for both CV and LinkedIn, and it fits around Pfizer hours.",
+    "link": "https://www.omdena.com/projects",
+    "image": "https://omdena-website-8spwugygz-omdena-clouds-projects.vercel.app/images/omdena-og-banner.png"
+   },
+   {
+    "id": "forage-bcg-strategy-consulting",
+    "name": "BCG Strategy Consulting Job Simulation",
+    "org": "BCG on Forage",
+    "type": "Virtual job simulation",
+    "sectors": [
+     "Consulting",
+     "Strategy"
+    ],
+    "format": "Online, self-paced, 4 to 5 hours",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Anytime",
+    "what": "Help a client company respond to changing market conditions, with tasks like those of BCG consultants and designers. You see real model answers after each task and get a certificate.",
+    "fit": "A quick way to test whether strategy consulting is for you before 2027 internship applications. BCG asks you to list it as an extracurricular, not as work experience.",
+    "link": "https://www.theforage.com/simulations/bcg/strategy-consulting-jk76"
+   },
+   {
+    "id": "forage-bofa-sales-trading",
+    "name": "Global Markets Sales & Trading Analyst simulation",
+    "org": "Bank of America on Forage",
+    "type": "Virtual job simulation",
+    "sectors": [
+     "Finance",
+     "Fintech"
+    ],
+    "format": "Online, self-paced, 3 to 4 hours",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Anytime",
+    "what": "Introductory tasks from a sales and trading desk: reading markets and pitching ideas to clients, with model answers and a certificate.",
+    "fit": "A low-effort look at capital markets, pairing well with fintech hackathons. You could finish it in an afternoon after work.",
+    "link": "https://www.theforage.com/simulations/bank-of-america/sales-and-trading-analyst-i5jo"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "picks": [
    {
