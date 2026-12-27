@@ -508,26 +508,6 @@
   "added": "2026-12-16"
  },
  {
-  "id": "genhacks",
-  "name": "GenHacks",
-  "org": "GenHacks (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "Health",
-   "Sustainability",
-   "AI"
-  ],
-  "format": "Online",
-  "team": "Solo or team, students",
-  "deadline": "2026-12-26",
-  "when": "Submissions close",
-  "what": "A beginner-friendly virtual hackathon with tracks including Healthcare & Environmental and AI & Agentic Systems.",
-  "fit": "A short holiday build with a health track.",
-  "link": "https://genhacks-open.devpost.com/",
-  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/large.png",
-  "added": "2026-12-16"
- },
- {
   "id": "talent-land-mexico-2027",
   "name": "Talent Land México 2027",
   "org": "Talent Land",
@@ -951,25 +931,6 @@
   "added": "2026-12-20"
  },
  {
-  "id": "computational-science-challenge-2026",
-  "name": "Computational Science Challenge",
-  "org": "Global Innovation League (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "Data",
-   "Technology"
-  ],
-  "format": "Online, free, Dec 10 to 26",
-  "team": "Students of legal age",
-  "deadline": "2026-12-26",
-  "when": "Submissions close",
-  "what": "Solve a real problem with code and math: simulation, applied mathematics, scientific AI. Non-cash awards.",
-  "fit": "A simulation or optimization model from class could be entered almost as is.",
-  "link": "https://computational-science.devpost.com/",
-  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/155/046/datas/large.png",
-  "added": "2026-12-20"
- },
- {
   "id": "kaggle-ptcg-ai-battle",
   "name": "Pokémon TCG AI Battle Challenge (Playground)",
   "org": "The Pokémon Company on Kaggle",
@@ -1147,62 +1108,6 @@
   "added": "2026-12-21"
  },
  {
-  "id": "neuroquest-2026",
-  "name": "NeuroQuest: Exploring the Science of the Mind",
-  "org": "Global Innovation League (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "Health",
-   "AI"
-  ],
-  "format": "Online, free",
-  "team": "Students 13+",
-  "deadline": "2026-12-26",
-  "when": "Submissions close",
-  "what": "Neuroscience projects through code, models or research. Non-cash prizes.",
-  "fit": "A short holiday health-science project.",
-  "link": "https://neuro-quest.devpost.com/",
-  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/307/datas/large.png",
-  "added": "2026-12-22"
- },
- {
-  "id": "genomex-2026",
-  "name": "GenomeX: Decoding the Blueprint of Life",
-  "org": "Global Innovation League (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "Health",
-   "Education"
-  ],
-  "format": "Online, free",
-  "team": "Students 13+",
-  "deadline": "2026-12-26",
-  "when": "Submissions close",
-  "what": "Genetics and genomics projects: proposals, simulations, educational apps. Non-cash prizes.",
-  "fit": "Light entry on a pharma-adjacent topic.",
-  "link": "https://genomex.devpost.com/",
-  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/345/datas/large.png",
-  "added": "2026-12-22"
- },
- {
-  "id": "biodiscovery-2026",
-  "name": "BioDiscovery: Exploring the Science of Life",
-  "org": "Global Innovation League (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "Health",
-   "Education"
-  ],
-  "format": "Online, free",
-  "team": "Students",
-  "deadline": "2026-12-26",
-  "when": "Submissions close",
-  "what": "Biology-themed projects with non-cash awards.",
-  "fit": "Same organizer as GenomeX; pick one.",
-  "link": "https://biodiscovery.devpost.com/",
-  "added": "2026-12-22"
- },
- {
   "id": "kaggle-google-quantum-circuits",
   "name": "Google Quantum AI: Verifiable Quantum Circuit Compilation",
   "org": "Google on Kaggle",
@@ -1239,25 +1144,6 @@
   "added": "2026-12-22"
  },
  {
-  "id": "gil-future-materials",
-  "name": "Future Materials",
-  "org": "Global Innovation League (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "Sustainability",
-   "Design"
-  ],
-  "format": "Online, free, Dec 10 to 26",
-  "team": "See eligibility on page",
-  "deadline": "2026-12-26",
-  "when": "Submissions close",
-  "what": "Projects on new and sustainable materials. Non-cash awards.",
-  "fit": "A quick sustainability entry.",
-  "link": "https://future-materials.devpost.com/",
-  "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/155/923/datas/large.png",
-  "added": "2026-12-23"
- },
- {
   "id": "cracklehacks-2026",
   "name": "CrackleHacks",
   "org": "Hyperlattice (on Devpost)",
@@ -1273,24 +1159,6 @@
   "what": "Education, gaming and web projects; $335 in prizes.",
   "fit": "Small holiday hackathon if you want a quick build.",
   "link": "https://cracklehacks.devpost.com/",
-  "added": "2026-12-23"
- },
- {
-  "id": "civ-advent-mini-ctf",
-  "name": "CiV Advent Mini-CTF Week",
-  "org": "CiV (on Devpost)",
-  "type": "Capture the flag",
-  "sectors": [
-   "Technology",
-   "Cybersecurity"
-  ],
-  "format": "Online, Dec 20 to 26",
-  "team": "See eligibility on page",
-  "deadline": "2026-12-26",
-  "when": "Ends Dec 26",
-  "what": "Beginner cybersecurity puzzles over the holidays.",
-  "fit": "A fun intro to security thinking.",
-  "link": "https://civ-advent-mini-ctf-week.devpost.com/",
   "added": "2026-12-23"
  },
  {
@@ -1398,5 +1266,58 @@
   "fit": "Finance breadth.",
   "link": "https://www.theforage.com/simulations/vista-equity-partners/demystifying-private-equity-xzrs",
   "added": "2026-12-26"
+ },
+ {
+  "id": "forage-pwc-management-consulting",
+  "name": "PwC Management Consulting simulation",
+  "org": "PwC US on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Consulting"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Management-consulting tasks with model answers.",
+  "fit": "Consulting breadth.",
+  "link": "https://www.theforage.com/simulations/pwc-us/management-consulting-gwcm",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "forage-kpmg-advisory",
+  "name": "KPMG Advisory simulation",
+  "org": "KPMG US on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Consulting",
+   "Finance"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Advisory tasks with model answers.",
+  "fit": "Big Four exposure.",
+  "link": "https://www.theforage.com/simulations/kpmg-us/advisory-f7ke",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "forage-bcg-digital-transformation",
+  "name": "BCG Digital Transformation simulation",
+  "org": "BCG on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Consulting",
+   "Technology"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Digital transformation tasks at BCG.",
+  "fit": "Tech and strategy together.",
+  "link": "https://www.theforage.com/simulations/bcg/digital-transformation-pk18",
+  "added": "2026-12-27"
  }
 ]
