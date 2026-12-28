@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-28",
+  "picks": [
+   {
+    "id": "college-poker-bot-league",
+    "name": "College Poker Bot League",
+    "org": "College Poker Bot League",
+    "type": "Online coding league",
+    "sectors": [
+     "Finance",
+     "Data",
+     "AI"
+    ],
+    "format": "Online, nightly matches from Dec 28; finals Jan 11 to 13",
+    "team": "Solo or team of 2; sign up with a school email",
+    "deadline": "2027-01-10",
+    "when": "Last bot upload (top 32 go to the finals)",
+    "what": "Write a bot that plays 6-player No-Limit Hold'em. Bots play 6,000 hands every night with a fresh public leaderboard each morning, and a starter kit gets you running in minutes. Free.",
+    "fit": "Probability, risk and decision-making under uncertainty are the core skills of quant trading, which makes this a fun fintech CV line. Nightly results let you improve a little each evening after work.",
+    "link": "https://pokerbotleague.com/",
+    "image": "https://studentcompetitions.com/storage/competitions/2026/12/large/5b4e3111-17c1-40e0-9c8c-702c9095c666.jpg"
+   },
+   {
+    "id": "icelandic-ai-championship-2027",
+    "name": "Icelandic AI Championship 2027",
+    "org": "Gervigreindarkeppni Íslands",
+    "type": "Online ML competition",
+    "sectors": [
+     "Data",
+     "AI"
+    ],
+    "format": "Online, one week, Jan 13 to 20",
+    "team": "Teams of 1 to 3; ages 15+, with University and Open divisions",
+    "deadline": "2027-01-18",
+    "when": "Registration closes (competition runs Jan 13 to 20)",
+    "what": "Build machine-learning models for three challenges on real Icelandic data, with a live leaderboard all week. Beginners get a Python learning path. Free to join, but cash prizes and jobs go only to Iceland residents.",
+    "fit": "A short, structured week of ML practice in January, ideal before classes restart. Do it for the leaderboard rank and the skills, not the prize.",
+    "link": "https://gervigreindarkeppni.is",
+    "image": "https://studentcompetitions.com/storage/competitions/2026/12/large/8c7efd7b-3526-4cad-9e6a-49117f77a3d5.jpg"
+   },
+   {
+    "id": "be-my-eyes",
+    "name": "Be My Eyes volunteer",
+    "org": "Be My Eyes",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Social impact",
+     "Health"
+    ],
+    "format": "Phone app, any time",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Ongoing",
+    "what": "Answer short video calls from blind and low-vision people who need a sighted helper, for example to read a label or pick a color. Calls come in your language, including Spanish, and you answer only when you're free.",
+    "fit": "Zero setup and real help in two-minute moments. A nice accessibility story to pair with any health or AI project.",
+    "link": "https://www.bemyeyes.com/",
+    "image": "https://www.bemyeyes.com/wp-content/uploads/2026/09/bme-social-logo.png"
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "picks": [
    {
