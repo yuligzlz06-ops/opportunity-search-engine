@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-29",
+  "picks": [
+   {
+    "id": "gevc-season-4",
+    "name": "Global Equity Valuation Competition (Season 4)",
+    "org": "A. Stotz Investment Research / Valuation Master Class",
+    "type": "Finance competition",
+    "sectors": [
+     "Finance",
+     "Consulting"
+    ],
+    "format": "Online, three rounds: report, recorded pitch, live final",
+    "team": "Solo; students and professionals with basic financial-statement knowledge",
+    "deadline": "2027-01-20",
+    "when": "Registration closes (reports due Feb 11, final Mar 2)",
+    "what": "Pick a listed company, write an equity research report, then defend your buy or sell thesis in a recorded pitch and a live final. All participants get Koyfin Premium for research. The winner gets $1,000 and mentoring.",
+    "fit": "The most direct finance CV line yet: a real valuation report you can show in banking or consulting interviews. Report work falls in February, after Pfizer hours.",
+    "link": "https://valuationmasterclass.com/gevc/",
+    "image": "https://valuationmasterclass.com/wp-content/uploads/2026/10/VMC-ASIR-Logo.png"
+   },
+   {
+    "id": "quillctf-jan-2027",
+    "name": "QuillCTF January 2027",
+    "org": "QuillAudits",
+    "type": "Online security contest",
+    "sectors": [
+     "Fintech",
+     "Technology"
+    ],
+    "format": "Online, solo; contest starts Jan 16",
+    "team": "Solo; open to everyone, any country, AI tools allowed",
+    "deadline": "2027-01-28",
+    "when": "Contest closes",
+    "what": "Read ten small Solidity smart contracts, each with one bug, and work out the exploit (for example how much ETH an attacker could drain). Free, with a warm-up contract open now. The top 4 share $250 and the top 5 get an internship interview.",
+    "fit": "A beginner-friendly look into blockchain and DeFi security, a niche fintech skill. The internship interview is the real prize.",
+    "link": "https://studentcompetitions.com/competitions/quillctf-january-2027",
+    "image": "https://studentcompetitions.com/storage/competitions/2026/12/thumb/c7e98462-9422-4768-97e0-1314ddddf7e4.jpg"
+   },
+   {
+    "id": "speed-demon-ii",
+    "name": "Speed Demon II: Golden Gate Grand Prix",
+    "org": "Hackathon Raptors",
+    "type": "Online hackathon",
+    "sectors": [
+     "Technology",
+     "AI"
+    ],
+    "format": "Online, Jan 29 to Feb 1 (72 hours)",
+    "team": "Teams of 1 to 4; students and professionals from anywhere",
+    "deadline": "2027-01-30",
+    "when": "Event window ends Feb 1",
+    "what": "Use coding agents to make slow code faster in unusual languages. Every push is benchmarked and sets your car's speed in a live 3D race through San Francisco. $2,000 cash plus $9,000+ in partner prizes, free.",
+    "fit": "Learn to direct AI coding agents, a future-facing skill, in a fun weekend format with classmates.",
+    "link": "https://studentcompetitions.com/competitions/speed-demon-ii-golden-gate-grand-prix",
+    "image": "https://studentcompetitions.com/storage/competitions/2026/12/thumb/7cacb4b1-e341-4024-954c-526bafd1b489.jpg"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "picks": [
    {

@@ -1319,5 +1319,42 @@
   "fit": "Tech and strategy together.",
   "link": "https://www.theforage.com/simulations/bcg/digital-transformation-pk18",
   "added": "2026-12-27"
+ },
+ {
+  "id": "spot-the-ai-mistake-2027",
+  "name": "Spot the AI Mistake 2027",
+  "org": "IAPQB",
+  "type": "Online quiz contest",
+  "sectors": [
+   "AI",
+   "Education"
+  ],
+  "format": "Online, 20-minute test any time Jan 4 to 31; Spanish available",
+  "team": "Solo, 18+",
+  "deadline": "2027-01-31",
+  "when": "Test window closes",
+  "what": "Compare AI-written text with its source and find the errors.",
+  "fit": "20 minutes for a certificate.",
+  "link": "https://iapqb.org/en/challenge/",
+  "added": "2026-12-29"
+ },
+ {
+  "id": "cheotseon-ai-maker-r1",
+  "name": "Cheotseon AI Creator & Maker Debut Stage",
+  "org": "Silsok Plus",
+  "type": "Online showcase",
+  "sectors": [
+   "AI",
+   "Finance",
+   "Education"
+  ],
+  "format": "Online, free, no account",
+  "team": "Solo",
+  "deadline": "2027-01-31",
+  "when": "Entry deadline",
+  "what": "Submit an AI tool, chatbot or template, with finance and education categories.",
+  "fit": "A place to show any side project.",
+  "link": "https://studentcompetitions.com/competitions/cheotseon-ai-creator-maker-debut-stage-round-1",
+  "added": "2026-12-29"
  }
 ]
