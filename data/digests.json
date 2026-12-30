@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-30",
+  "picks": [
+   {
+    "id": "project-q2-72h-research-hackathon",
+    "name": "72-Hour Research Hackathon 2027",
+    "org": "Project Q2",
+    "type": "Online research hackathon",
+    "sectors": [
+     "Health",
+     "Education",
+     "Social impact"
+    ],
+    "format": "Online, 3 days",
+    "team": "Solo or teams of 2 to 4 (you can ask to be matched); undergraduates from any country",
+    "deadline": "2027-02-10",
+    "when": "Application deadline",
+    "what": "Topics from several fields are revealed on day one. Your team picks one, does evidence-based research and submits a mini research paper plus a recorded presentation within 72 hours. Finalists defend their work in front of PhDs, with venture and nonprofit accelerator scouts at the finale. Free.",
+    "fit": "A short, intense way to get a research paper on your CV, which is ideal with classmates. Choose a health or social topic.",
+    "link": "https://studentcompetitions.com/competitions/72-hour-research-hackathon-2027",
+    "image": "https://studentcompetitions.com/storage/competitions/2026/12/thumb/a377d907-ac72-4b9a-8ea1-95aedc96603f.jpg"
+   },
+   {
+    "id": "neuraviz-ai-challenge-2027",
+    "name": "NeuraViz AI Challenge 2026–27",
+    "org": "NeuraViz Technologies",
+    "type": "Online idea challenge",
+    "sectors": [
+     "AI",
+     "Social impact",
+     "Consulting"
+    ],
+    "format": "Online, written submission",
+    "team": "Solo; 18+, any country, no coding needed",
+    "deadline": "2027-01-31",
+    "when": "Submission deadline",
+    "what": "Describe a real-world problem and how AI could solve it, in your own words. Free, with a ₹1.5 lakh (about $1,800) prize pool for the 8 best ideas.",
+    "fit": "One evening of work. Your Pfizer supply-chain and forecasting experience gives you a credible problem to write about.",
+    "link": "https://studentcompetitions.com/competitions/neuraviz-ai-challenge-2026-27",
+    "image": "https://studentcompetitions.com/storage/competitions/2026/11/thumb/44e8a7f2-98e5-47f2-bca0-4767846aabd4.jpg"
+   },
+   {
+    "id": "forage-oliver-wyman-consulting",
+    "name": "Oliver Wyman Integrated Consulting Group simulation",
+    "org": "Oliver Wyman on Forage",
+    "type": "Virtual job simulation",
+    "sectors": [
+     "Consulting"
+    ],
+    "format": "Online, self-paced, free",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Anytime",
+    "what": "Consulting tasks from Oliver Wyman's integrated consulting team, with model answers and a certificate.",
+    "fit": "Oliver Wyman hires in Mexico City, and this adds a third consulting firm to your practice set.",
+    "link": "https://www.theforage.com/simulations/oliver-wyman/integrated-consulting-group-tvnj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "picks": [
    {

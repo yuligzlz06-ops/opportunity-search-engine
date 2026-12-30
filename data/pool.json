@@ -1356,5 +1356,23 @@
   "fit": "A place to show any side project.",
   "link": "https://studentcompetitions.com/competitions/cheotseon-ai-creator-maker-debut-stage-round-1",
   "added": "2026-12-29"
+ },
+ {
+  "id": "xfoundry-before-you-share",
+  "name": "Before You Share Xperience",
+  "org": "xFoundry",
+  "type": "Venture-building competition",
+  "sectors": [
+   "Technology",
+   "Social impact"
+  ],
+  "format": "18-month program, North America",
+  "team": "Team; check eligibility",
+  "deadline": "2027-02-28",
+  "when": "Application deadline",
+  "what": "Build a startup that restores missing context behind online content; eligible for a $1M SAFE.",
+  "fit": "Only if you want a long startup commitment.",
+  "link": "https://studentcompetitions.com/competitions/before-you-share-xperience",
+  "added": "2026-12-30"
  }
 ]
