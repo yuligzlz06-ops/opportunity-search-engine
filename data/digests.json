@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-31",
+  "picks": [
+   {
+    "id": "ai-in-finance-investing",
+    "name": "AI in Finance: Investing & Financial Decisions",
+    "org": "Open Health AI Collective",
+    "type": "Online hackathon",
+    "sectors": [
+     "Fintech",
+     "Finance",
+     "AI"
+    ],
+    "format": "Online, Dec 10 to Jan 10",
+    "team": "Solo or team; global, ages 14+, free",
+    "deadline": "2027-01-10",
+    "when": "Projects due 11:45 PM EST",
+    "what": "Build an AI tool that analyzes a portfolio, explains market behavior, compares investment strategies or improves financial literacy, then show your evidence and limitations. Non-cash prizes for best overall, research, venture, UI and presentation.",
+    "fit": "Fintech plus data in a beginner-friendly format, with 10 days left. Even a simple portfolio-risk explainer would make a solid project.",
+    "link": "https://ai-in-finance-investing.devpost.com/"
+   },
+   {
+    "id": "ventureforge-winter-2027",
+    "name": "VentureForge: Winter Break Startup Challenge",
+    "org": "Global Innovation League",
+    "type": "Online startup challenge",
+    "sectors": [
+     "Social impact",
+     "Consulting",
+     "Technology"
+    ],
+    "format": "Online, Dec 27 to Jan 3, no-code welcome",
+    "team": "Solo or team; students 13+, free",
+    "deadline": "2027-01-03",
+    "when": "Submission deadline (8 PM EST)",
+    "what": "Spot a real problem, build a working product (a no-code app or website is fine) and pitch it with a demo and a business brief. It includes a free Momen no-code workshop. Prizes are up to $2,000 in Momen credit, with a Community & Social Good category.",
+    "fit": "A quick sprint over New Year's weekend. A business brief plus a demo is exactly the consulting-style output you want on a CV.",
+    "link": "https://ventureforge.devpost.com/",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/293/380/datas/large.png"
+   },
+   {
+    "id": "tarjimly-volunteer",
+    "name": "Tarjimly volunteer translator",
+    "org": "Tarjimly",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Social impact",
+     "Health"
+    ],
+    "format": "Phone app, any time",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Ongoing",
+    "what": "Use your Spanish and English to translate for refugees and displaced people through a phone app, including messages, documents and short calls. More than 56,000 volunteers have helped over 700,000 people.",
+    "fit": "Your bilingual skill becomes direct impact in short sessions after work. It's a meaningful story for interviews.",
+    "link": "https://www.tarjimly.org/",
+    "image": "https://cdn.prod.website-files.com/62ebea99d6671b2fe6fc5043/68b996294fc71b343c306427_Hero%20Header%20(560%20x%20560%20px).png"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "picks": [
    {

@@ -1144,24 +1144,6 @@
   "added": "2026-12-22"
  },
  {
-  "id": "cracklehacks-2026",
-  "name": "CrackleHacks",
-  "org": "Hyperlattice (on Devpost)",
-  "type": "Hackathon",
-  "sectors": [
-   "Education",
-   "Technology"
-  ],
-  "format": "Online, Dec 20 to 30",
-  "team": "See eligibility on page",
-  "deadline": "2026-12-30",
-  "when": "Submissions close",
-  "what": "Education, gaming and web projects; $335 in prizes.",
-  "fit": "Small holiday hackathon if you want a quick build.",
-  "link": "https://cracklehacks.devpost.com/",
-  "added": "2026-12-23"
- },
- {
   "id": "zindi-telcoretrieve",
   "name": "TelcoRetrieve Challenge",
   "org": "ITU on Zindi",
