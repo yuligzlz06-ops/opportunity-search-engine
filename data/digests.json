@@ -1,5 +1,62 @@
 [
  {
+  "date": "2027-01-01",
+  "picks": [
+   {
+    "id": "bpeace-central-america-finance",
+    "name": "Advise Central American businesses on financial management",
+    "org": "Business Council for Peace (Bpeace)",
+    "type": "Remote skilled volunteering",
+    "sectors": [
+     "Finance",
+     "Consulting",
+     "Social impact"
+    ],
+    "format": "Remote, anywhere, Jan 11 to Jun 28, 2027",
+    "team": "Part of a volunteer advisor team (5 places); orientation required, Spanish needed",
+    "deadline": "2027-01-11",
+    "when": "Program start (apply before)",
+    "what": "Coach small businesses in Central America, many led by women, on financial management: cash flow, costing and planning. The listing also mentions HR experience, so check the requirements on the form.",
+    "fit": "A real consulting client in Spanish plus economic-development impact, which is the strongest consulting-style CV line in this digest. Sessions fit around Pfizer hours.",
+    "link": "https://idealist.org/en/volunteer-opportunity/f6f6ffa9e4cd4311b050bac51fa47639-advise-central-american-businesses-on-financial-management-business-council-for-peace-bpeace-winston-salem"
+   },
+   {
+    "id": "oppia-spanish-translation",
+    "name": "Translate math lessons into Spanish",
+    "org": "Oppia Foundation",
+    "type": "Remote volunteering",
+    "sectors": [
+     "Education",
+     "Social impact"
+    ],
+    "format": "Remote, anywhere, flexible hours",
+    "team": "Join an online volunteer translation team",
+    "deadline": "",
+    "when": "Ongoing",
+    "what": "Translate Oppia's free story-based math lessons from English to Spanish for underserved learners, many in Latin America. Oppia has served more than 1.7 million learners.",
+    "fit": "Education impact in your own language, in flexible hours. A good companion to any tech or data pick.",
+    "link": "https://idealist.org/en/volunteer-opportunity/415def5bd4e94f958966153d6c87f3e5-make-education-accessible-translate-simple-lessons-into-spanish-oppia-foundation-inc-sacramento"
+   },
+   {
+    "id": "forage-bcg-data-science",
+    "name": "BCG Data Science Job Simulation",
+    "org": "BCG on Forage",
+    "type": "Virtual job simulation",
+    "sectors": [
+     "Data",
+     "Consulting"
+    ],
+    "format": "Online, self-paced, free",
+    "team": "Solo",
+    "deadline": "",
+    "when": "Anytime",
+    "what": "Data-science tasks from BCG X: explore a client's data, engineer features and build a model to answer a business question. Model answers and a certificate included.",
+    "fit": "It connects data skills to consulting, exactly the profile you're building. You could finish it in a few evenings.",
+    "link": "https://www.theforage.com/simulations/bcg/data-science-ccdz"
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "picks": [
    {

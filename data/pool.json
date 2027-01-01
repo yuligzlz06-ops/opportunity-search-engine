@@ -1356,5 +1356,58 @@
   "fit": "Only if you want a long startup commitment.",
   "link": "https://studentcompetitions.com/competitions/before-you-share-xperience",
   "added": "2026-12-30"
+ },
+ {
+  "id": "forage-tata-data-visualisation",
+  "name": "Tata Data Visualisation simulation",
+  "org": "Tata on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Data"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Build dashboards for business questions.",
+  "fit": "Dashboard practice.",
+  "link": "https://www.theforage.com/simulations/tata/data-visualisation-p5xo",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "forage-bcg-data-for-decision-makers",
+  "name": "BCG Data for Decision Makers",
+  "org": "BCG on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Data",
+   "Consulting"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Use data to support business decisions.",
+  "fit": "Consulting with data.",
+  "link": "https://www.theforage.com/simulations/bcg/data-for-decision-makers-tod0",
+  "added": "2027-01-01"
+ },
+ {
+  "id": "forage-deloitte-data-analytics",
+  "name": "Deloitte Australia Data Analytics",
+  "org": "Deloitte on Forage",
+  "type": "Virtual job simulation",
+  "sectors": [
+   "Data",
+   "Consulting"
+  ],
+  "format": "Online, self-paced",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Anytime",
+  "what": "Data analytics and forensic technology tasks.",
+  "fit": "Big Four data work.",
+  "link": "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy",
+  "added": "2027-01-01"
  }
 ]
