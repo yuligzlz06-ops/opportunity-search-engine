@@ -1409,5 +1409,41 @@
   "fit": "Big Four data work.",
   "link": "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy",
   "added": "2027-01-01"
+ },
+ {
+  "id": "apycf-research-volunteer",
+  "name": "Research Volunteer (Data Analysis)",
+  "org": "Asia-Pacific Youth Culture Foundation",
+  "type": "Remote volunteering",
+  "sectors": [
+   "Data",
+   "Education"
+  ],
+  "format": "Remote, 20+ hours/week, 2-month minimum",
+  "team": "Solo",
+  "deadline": "",
+  "when": "Rolling",
+  "what": "Analyze welfare data for published community reports, with co-author credit.",
+  "fit": "Heavy time commitment, so only if you have spare weeks.",
+  "link": "https://idealist.org/en/volunteer-opportunity/9a31b858ae2f4c579414278f93f34353-research-volunteer-data-analysis-no-experience-required-asia-pacific-youth-culture-foundation-seattle",
+  "added": "2027-01-02"
+ },
+ {
+  "id": "crowddoing-medicinal-foods-data",
+  "name": "CrowdDoing Medicinal Foods: Data Science",
+  "org": "CrowdDoing",
+  "type": "Remote volunteering",
+  "sectors": [
+   "Health",
+   "Data"
+  ],
+  "format": "Remote, until Jun 9, 2027",
+  "team": "Team of 5",
+  "deadline": "2027-06-09",
+  "when": "Project end",
+  "what": "Build queries and analysis on a citizen-science food and health database.",
+  "fit": "Health data practice.",
+  "link": "https://idealist.org/en/volunteer-opportunity/15fc5e8ff16641f89649d2f60c75b673-crowddoing-medicinal-foods-data-science-m4a-foundation-crowddoing-el-dorado-hills",
+  "added": "2027-01-02"
  }
 ]

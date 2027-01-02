@@ -1,5 +1,64 @@
 [
  {
+  "date": "2027-01-02",
+  "picks": [
+   {
+    "id": "hxn-data-impact-volunteer",
+    "name": "Data Analysis & Impact Measurement Volunteer",
+    "org": "Hecho por Nosotros (HxN) / animaná",
+    "type": "Remote skilled volunteering",
+    "sectors": [
+     "Sustainability",
+     "Data",
+     "Social impact"
+    ],
+    "format": "Remote, anywhere, flexible hours",
+    "team": "Solo, within an international NGO team; students welcome",
+    "deadline": "",
+    "when": "Rolling (recommendation letter after 6 months)",
+    "what": "Help a Buenos Aires NGO working on sustainable fashion and inclusive development analyze project data, define impact indicators and support monitoring reports. Basic spreadsheet skills are enough, and academic credit is possible.",
+    "fit": "Latin American, Spanish-friendly and data-driven. Impact measurement is a consulting and ESG skill, and the recommendation letter is a concrete payoff.",
+    "link": "https://idealist.org/en/volunteer-opportunity/d0bd484ea4fc47728a050f2617b90361-data-analysis-impact-measurement-volunteer-hecho-por-nosotros-buenos-aires"
+   },
+   {
+    "id": "hhp-health-data-analyst",
+    "name": "Data Analyst (Health + Program Insights)",
+    "org": "Human Health Project",
+    "type": "Remote skilled volunteering",
+    "sectors": [
+     "Health",
+     "Data",
+     "Social impact"
+    ],
+    "format": "Remote, anywhere, 5 to 8 hours a week",
+    "team": "Solo; 18+, pre-screen form",
+    "deadline": "",
+    "when": "Rolling",
+    "what": "Turn a health-literacy charity's raw program data into insights and dashboards that show its impact on underserved patients. Public-health metrics knowledge is a bonus.",
+    "fit": "Health plus data matches your Pfizer experience, and a few hours a week fits easily after 2 PM.",
+    "link": "https://idealist.org/en/volunteer-opportunity/e8a5574da33041f0b40c80abff23f2a6-data-analyst-health-program-insights-human-health-project-los-angeles"
+   },
+   {
+    "id": "crowddoing-wildfire-data-viz",
+    "name": "Data Visualization / BI Analyst: Wildfire Prevention",
+    "org": "CrowdDoing (M4A Foundation)",
+    "type": "Remote skilled volunteering",
+    "sectors": [
+     "Sustainability",
+     "Data",
+     "Finance"
+    ],
+    "format": "Remote, anywhere, Dec 9, 2026 to Jun 9, 2027",
+    "team": "Team of up to 15 volunteers; orientation required",
+    "deadline": "2027-06-09",
+    "when": "Project ends (join anytime before)",
+    "what": "Collect wildfire-related data, do GIS mapping and generate insights that help design financing for wildfire prevention.",
+    "fit": "Climate-risk analytics with a finance angle, a fast-growing field. It's a good portfolio piece if you like maps and dashboards.",
+    "link": "https://idealist.org/en/volunteer-opportunity/4d0ed9c557ea4ffd983bf18eb730b785-data-visualization-business-intelligence-analyst-volunteer-wildfire-prevention-m4a-foundation-crowddoing-el-dorado-hills"
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "picks": [
    {
